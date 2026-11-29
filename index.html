@@ -181,9 +181,20 @@
     <option value="q_cc">cc. THỜI TIẾT & KHÍ HẬU </option>
     <option value="q_dd">dd. CẢM XÚC & LỜI KHEN </option>
     <option value="q_ee">ee. THỂ THAO & SỨC KHỎE </option>
-    <option value="q_ff">ff. CÁC CÂU HỎI NGẮN THƯỜNG DÙNG </option>
-    <option value="q_gg">gg. CÁC CÂU TRẢ LỜI NGẮN </option>
-    <option value="q_hh">hh. GIAO TIẾP VỚI TRẺ EM </option>
+    
+    <option value="q_ii">ii. HỎI THĂM HÀNG XÓM </option>
+    <option value="q_kk">kk. KHI ĐI DÃ NGOẠI & CẮM TRẠ</option>
+    <option value="q_ll">ll. Ở TIỆM MỸ PHẨM </option>
+    <option value="q_mm">mm. Ở TIỆM CHỤP HÌNH </option>
+    <option value="q_nn">nn. Ở TIỆM MAY QUẦN ÁO </option>
+    <option value="q_oo">oo. Ở TIỆM BÁN SÁCH, BÁO </option>
+    <option value="q_pp">pp. Ở BƯU ĐIỆN </option>
+    <option value="q_qq">qq. GỌI CẤP CỨU & KHẨN CẤP </option>
+
+
+    <option value="q_xx">xx. GIAO TIẾP VỚI TRẺ EM </option>
+    <option value="q_yy">yy. CÁC CÂU HỎI NGẮN THƯỜNG DÙNG </option>
+    <option value="q_zz">zz. CÁC CÂU TRẢ LỜI NGẮN </option>
 
 
 </select>
@@ -4248,9 +4259,9 @@ items: [
                   }
                 ]
             },
-                        q_ff: {
-                id: "q_ff",
-                title: "ff. CÁC CÂU HỎI NGẮN THƯỜNG DÙNG (Common Short Questions)",
+                        q_yy: {
+                id: "q_yy",
+                title: "yy. CÁC CÂU HỎI NGẮN THƯỜNG DÙNG (Common Short Questions)",
                 items: [
                     // 1. What happened?
                     {
@@ -4587,9 +4598,9 @@ keywordsAns: ["everything", "bill", "that's all", "no", "receipt"]
 
 
 
-                q_gg: {
-                id: "q_gg",
-                title: "gg. CÁC CÂU TRẢ LỜI NGẮN (Short Responses)",
+                q_zz: {
+                id: "q_zz",
+                title: "zz. CÁC CÂU TRẢ LỜI NGẮN (Short Responses)",
                 items: [
                     // 1. Let's go!
                     {
@@ -6182,9 +6193,9 @@ keywordsAns: ["active", "fresh food", "positive mindset", "exercise", "daily", "
 }
 ]
 },
-            q_hh: {
-                id: "q_hh",
-                title: "hh. GIAO TIẾP VỚI TRẺ EM (Talking with Kids)",
+            q_xx: {
+                id: "q_xx",
+                title: "xx. GIAO TIẾP VỚI TRẺ EM (Talking with Kids)",
                 items: [
                     // 1. Chào hỏi, hỏi tên & đánh vần tên
                     {
@@ -6363,9 +6374,566 @@ keywordsAsk: ["work to take care", "have to go", "goodbye", "buddy"],
 keywordsAns: ["goodbye", "bye", "great day", "see you", "soon", "take care"]
 }
 ]
+},
+            // =========================================================================
+            // 1. CHỦ ĐỀ ii: HỎI THĂM HÀNG XÓM (6 Tình huống)
+            // =========================================================================
+            q_ii: {
+                id: "q_ii",
+                title: "ii. HỎI THĂM HÀNG XÓM (Chatting with Neighbors)",
+                items: [
+                    {
+                        id: 666,
+                        subTopic: "Hàng xóm 1: Chào hàng xóm mới chuyển đến",
+                        qEn: "Hi there! I heard you just moved into the house next door. Welcome to the neighborhood!",
+                        qVi: "Chào bạn! Tôi nghe nói bạn vừa chuyển đến căn nhà bên cạnh. Chào mừng đến với khu phố của chúng ta!",
+                        aEn: "Thank you so much! Everyone here has been so warm and welcoming.",
+                        aVi: "Cảm ơn bạn rất nhiều! Mọi người ở đây thật sự rất ấm áp và hiếu khách.",
+                        keywordsAsk: ["moved into", "next door", "neighborhood", "welcome"],
+                        keywordsAns: ["thank", "warm", "welcoming", "neighbor", "glad", "nice"]
+                    },
+                    {
+                        id: 667,
+                        subTopic: "Hàng xóm 2: Hỏi thăm sức khỏe & công việc buổi sáng",
+                        qEn: "Good morning! How are you and your family doing this week?",
+                        qVi: "Chào buổi sáng! Tuần này bạn và gia đình khỏe cả chứ?",
+                        aEn: "We are all doing great, thank you! Just watering the garden before work.",
+                        aVi: "Cả nhà tôi đều khỏe, cảm ơn bạn! Tôi chỉ đang tưới vườn cây một chút trước khi đi làm.",
+                        keywordsAsk: ["good morning", "family doing", "this week"],
+                        keywordsAns: ["doing great", "watering", "garden", "before work", "well", "thank"]
+                    },
+                    {
+                        id: 668,
+                        subTopic: "Hàng xóm 3: Chia sẻ trái cây / đồ ăn nhà làm",
+                        qEn: "Our mango tree had a huge harvest, so I brought a basket of sweet mangoes for your family!",
+                        qVi: "Cây xoài nhà tôi năm nay sai trĩu quả nên tôi mang sang biếu gia đình bạn một giỏ xoài ngọt đây!",
+                        aEn: "How thoughtful of you! They look so fresh and delicious, thank you!",
+                        aVi: "Bạn thật chu đáo quá! Xoài trông tươi ngon quá chừng, cảm ơn bạn nhé!",
+                        keywordsAsk: ["mango", "harvest", "basket", "brought"],
+                        keywordsAns: ["thoughtful", "fresh", "delicious", "thank", "sweet", "kind"]
+                    },
+                    {
+                        id: 669,
+                        subTopic: "Hàng xóm 4: Nhờ nhận giúp bưu phẩm khi vắng nhà",
+                        qEn: "I'm going out for an hour. Could you please sign for my delivery package if the courier arrives?",
+                        qVi: "Tôi ra ngoài khoảng một tiếng. Nếu nhân viên giao hàng tới, bạn ký nhận giúp tôi gói bưu phẩm được không?",
+                        aEn: "Of course! I'll keep it safe at my house until you get back.",
+                        aVi: "Tất nhiên rồi! Tôi sẽ giữ cẩn thận ở nhà tôi cho đến khi bạn về.",
+                        keywordsAsk: ["sign for", "delivery package", "courier", "going out"],
+                        keywordsAns: ["of course", "keep it safe", "get back", "sure", "no problem", "package"]
+                    },
+                    {
+                        id: 670,
+                        subTopic: "Hàng xóm 5: Nhắc nhở lịch thu gom rác / vệ sinh ngõ",
+                        qEn: "Excuse me, do you remember what time the garbage truck comes by on Tuesdays?",
+                        qVi: "Xin lỗi, bạn có nhớ xe thu gom rác đi qua vào mấy giờ mỗi thứ Ba không?",
+                        aEn: "They usually come around 7 PM, so we put our trash bags out at 6:30.",
+                        aVi: "Xe thường tới khoảng 7 giờ tối, nên chúng ta mang túi rác ra lúc 6 giờ 30 nhé.",
+                        keywordsAsk: ["garbage truck", "tuesdays", "trash", "what time"],
+                        keywordsAns: ["7 pm", "seven", "trash bags", "6:30", "evening", "usually", "7"]
+                    },
+                    {
+                        id: 671,
+                        subTopic: "Hàng xóm 6: Nhờ trông chừng nhà cửa khi đi du lịch",
+                        qEn: "My family is going away for three days this weekend. Could you keep an eye on our house?",
+                        qVi: "Cuối tuần này cả nhà tôi đi vắng ba ngày. Bạn để mắt trông chừng nhà giúp chúng tôi nhé?",
+                        aEn: "Don't worry at all! Enjoy your trip, I'll check on your gate every evening.",
+                        aVi: "Đừng lo lắng gì cả! Chúc cả nhà đi chơi vui vẻ, tối nào tôi cũng sẽ ngó qua cổng nhà bạn.",
+                        keywordsAsk: ["going away", "keep an eye", "three days", "house"],
+                        keywordsAns: ["worry", "enjoy your trip", "check", "gate", "evening", "safe", "sure"]
+                    }
+                ]
+            },
+
+            // =========================================================================
+            // 2. CHỦ ĐỀ kk: KHI ĐI DÃ NGOẠI & CẮM TRẠI (6 Tình huống)
+            // =========================================================================
+            q_kk: {
+                id: "q_kk",
+                title: "kk. KHI ĐI DÃ NGOẠI & CẮM TRẠI (Picnic & Camping)",
+                items: [
+                    {
+                        id: 672,
+                        subTopic: "Dã ngoại 1: Chuẩn bị đồ ăn và thảm trải",
+                        qEn: "What food and drinks did you pack in the picnic basket today?",
+                        qVi: "Hôm nay bạn đã chuẩn bị những đồ ăn và thức uống gì trong giỏ dã ngoại vậy?",
+                        aEn: "I packed sandwiches, fresh fruit, roasted chicken, and cold lemonade.",
+                        aVi: "Tôi đã gói bánh mì kẹp, trái cây tươi, gà nướng và nước chanh lạnh.",
+                        keywordsAsk: ["picnic basket", "pack", "food and drinks"],
+                        keywordsAns: ["sandwiches", "fruit", "chicken", "lemonade", "snacks", "water", "packed"]
+                    },
+                    {
+                        id: 673,
+                        subTopic: "Dã ngoại 2: Tìm bãi cỏ đẹp dưới bóng cây",
+                        qEn: "Where should we spread out our picnic blanket?",
+                        qVi: "Chúng ta nên trải tấm thảm dã ngoại ở chỗ nào đây?",
+                        aEn: "Let's set it up under that big shady oak tree overlooking the lake.",
+                        aVi: "Chúng ta hãy trải dưới tán cây sồi râm mát lớn kia nhìn ra mặt hồ nhé.",
+                        keywordsAsk: ["spread out", "picnic blanket", "where"],
+                        keywordsAns: ["shady", "tree", "lake", "grass", "under", "overlooking", "spot"]
+                    },
+                    {
+                        id: 674,
+                        subTopic: "Dã ngoại 3: Dựng lều cắm trại",
+                        qEn: "Can you give me a hand pitching the tent before the wind picks up?",
+                        qVi: "Bạn giúp tôi một tay dựng lều trước khi gió thổi mạnh lên được không?",
+                        aEn: "Sure! You hold the tent poles steady and I will hammer the stakes into the ground.",
+                        aVi: "Chắc chắn rồi! Bạn giữ chắc cọc lều nhé, tôi sẽ đóng chốt xuống đất.",
+                        keywordsAsk: ["pitching the tent", "tent", "give me a hand", "wind"],
+                        keywordsAns: ["poles", "steady", "hammer", "stakes", "ground", "sure", "tent"]
+                    },
+                    {
+                        id: 675,
+                        subTopic: "Dã ngoại 4: Nướng thịt BBQ ngoài trời",
+                        qEn: "Is the charcoal grill hot enough to start roasting the skewers?",
+                        qVi: "Bếp than hoa đã đủ nóng để bắt đầu nướng các xiên thịt chưa?",
+                        aEn: "Yes, the coals are glowing red! Hand me the marinated beef and corn.",
+                        aVi: "Rồi, than đang hồng rực rồi! Đưa cho tôi thịt bò ướp và bắp ngô đi.",
+                        keywordsAsk: ["charcoal grill", "hot enough", "roasting", "bbq"],
+                        keywordsAns: ["coals", "glowing", "beef", "corn", "skewers", "ready", "yes"]
+                    },
+                    {
+                        id: 676,
+                        subTopic: "Dã ngoại 5: Bôi kem chống muỗi & côn trùng",
+                        qEn: "There are quite a few mosquitoes near the bushes. Did anyone bring bug spray?",
+                        qVi: "Gần bụi cây có khá nhiều muỗi. Có ai mang theo bình xịt chống côn trùng không?",
+                        aEn: "Here you go! Spray some on your arms and ankles to prevent mosquito bites.",
+                        aVi: "Của bạn đây! Xịt một ít lên cánh tay và cổ chân để tránh bị muỗi đốt nhé.",
+                        keywordsAsk: ["mosquitoes", "bug spray", "bushes", "insects"],
+                        keywordsAns: ["spray", "arms", "ankles", "prevent", "bites", "here you go", "repellent"]
+                    },
+                    {
+                        id: 677,
+                        subTopic: "Dã ngoại 6: Dọn dẹp rác bảo vệ môi trường trước khi về",
+                        qEn: "Before we leave the campsite, let's make sure we clean up all our trash.",
+                        qVi: "Trước khi rời khỏi bãi cắm trại, chúng ta hãy nhớ dọn sạch toàn bộ rác thải nhé.",
+                        aEn: "Absolutely! Let's put all plastic bottles and food wrappers into these garbage bags.",
+                        aVi: "Chắc chắn rồi! Hãy bỏ hết chai nhựa và vỏ đồ ăn vào những túi rác này.",
+keywordsAsk: ["campsite", "clean up", "trash", "before we leave"],
+keywordsAns: ["plastic bottles", "wrappers", "garbage bags", "clean", "environment", "absolutely"]
+}
+]
+},
+// =========================================================================
+// 3. CHỦ ĐỀ ll: Ở TIỆM MỸ PHẨM (6 Tình huống)
+// =========================================================================
+q_ll: {
+id: "q_ll",
+title: "ll. Ở TIỆM MỸ PHẨM (At the Cosmetics Store)",
+items: [
+{
+id: 678,
+subTopic: "Mỹ phẩm 1: Tìm kem chống nắng chỉ số cao",
+qEn: "Hello! I'm looking for a lightweight sunscreen with SPF 50 for beach weather.",
+qVi: "Chào bạn! Tôi đang tìm một loại kem chống nắng mỏng nhẹ có chỉ số SPF 50 để đi biển.",
+aEn: "This waterproof gel sunscreen is our bestseller; it absorbs fast without feeling greasy.",
+aVi: "Loại gel chống nắng chống nước này bán chạy nhất bên em; thấm nhanh mà không gây nhờn rít ạ.",
+keywordsAsk: ["sunscreen", "spf 50", "beach", "lightweight"],
+keywordsAns: ["waterproof", "gel", "bestseller", "absorbs", "greasy", "sunscreen", "spf"]
+},
+{
+id: 679,
+subTopic: "Mỹ phẩm 2: Hỏi sản phẩm cho da nhạy cảm / da khô",
+qEn: "Do you have a gentle moisturizer suitable for dry and sensitive skin?",
+qVi: "Cửa hàng có loại kem dưỡng ẩm dịu nhẹ nào phù hợp cho da khô và nhạy cảm không?",
+aEn: "Yes, this fragrance-free hydrating cream is dermatologically tested for sensitive skin.",
+aVi: "Có ạ, loại kem cấp ẩm không hương liệu này đã được kiểm nghiệm da liễu cho da nhạy cảm.",
+keywordsAsk: ["moisturizer", "dry", "sensitive skin", "gentle"],
+keywordsAns: ["fragrance-free", "hydrating", "cream", "sensitive skin", "tested", "yes"]
+},
+{
+id: 680,
+subTopic: "Mỹ phẩm 3: Xin dùng thử mẫu thử (Tester)",
+qEn: "Can I try a sample of this matte lipstick shade on the back of my hand?",
+qVi: "Tôi có thể thử màu son lì này lên mu bàn tay được không?",
+aEn: "Of course! Here is a clean applicator and a makeup remover wipe right next to the mirror.",
+aVi: "Tất nhiên rồi ạ! Đây là cọ thử sạch và khăn tẩy trang ngay cạnh gương ạ.",
+keywordsAsk: ["try a sample", "lipstick", "shade", "tester"],
+keywordsAns: ["applicator", "makeup remover", "mirror", "of course", "sure", "try"]
+},
+{
+id: 681,
+subTopic: "Mỹ phẩm 4: Tìm sữa rửa mặt làm sạch sâu",
+qEn: "What facial cleanser do you recommend for removing daily dust and oil?",
+qVi: "Bạn khuyên dùng loại sữa rửa mặt nào để làm sạch bụi bẩn và dầu nhờn hằng ngày?",
+aEn: "This foaming green tea cleanser cleans pores deeply while keeping your skin soft.",
+aVi: "Sữa rửa mặt tạo bọt trà xanh này làm sạch sâu lỗ chân lông mà vẫn giữ da mềm mại ạ.",
+keywordsAsk: ["facial cleanser", "dust", "oil", "recommend"],
+keywordsAns: ["foaming", "green tea", "pores", "soft", "cleanser", "deeply"]
+},
+{
+id: 682,
+subTopic: "Mỹ phẩm 5: Hỏi thành phần tự nhiên & không thử nghiệm động vật",
+qEn: "Are the skincare products in this line made from natural ingredients?",
+qVi: "Các sản phẩm chăm sóc da thuộc dòng này có được làm từ thành phần thiên nhiên không?",
+aEn: "Yes, they contain organic aloe vera and vitamin E, and are 100% cruelty-free.",
+aVi: "Vâng, sản phẩm chứa nha đam hữu cơ và vitamin E, đồng thời 100% không thử nghiệm trên động vật.",
+keywordsAsk: ["skincare", "natural ingredients", "organic"],
+keywordsAns: ["aloe vera", "vitamin e", "cruelty-free", "organic", "natural", "yes"]
+},
+{
+id: 683,
+subTopic: "Mỹ phẩm 6: Gói quà tặng mỹ phẩm",
+qEn: "I'm buying this perfume set as a birthday gift. Could you gift-wrap it for me?",
+qVi: "Tôi mua bộ nước hoa này làm quà sinh nhật. Bạn có thể gói quà giúp tôi được không?",
+aEn: "Certainly! We offer complimentary gift boxes with a ribbon and a greeting card.",
+aVi: "Chắc chắn rồi ạ! Bên em tặng kèm hộp quà thắt nơ và thiệp chúc mừng miễn phí ạ.",
+keywordsAsk: ["perfume", "birthday gift", "gift-wrap", "wrap"],
+keywordsAns: ["gift boxes", "ribbon", "greeting card", "complimentary", "certainly", "free"]
+}
+]
+},
+// =========================================================================
+// 4. CHỦ ĐỀ mm: Ở TIỆM CHỤP HÌNH (6 Tình huống)
+// =========================================================================
+q_mm: {
+id: "q_mm",
+title: "mm. Ở TIỆM CHỤP HÌNH (At the Photo Studio)",
+items: [
+{
+id: 684,
+subTopic: "Tiệm chụp hình 1: Chụp ảnh thẻ làm hộ chiếu / visa",
+qEn: "Hi, I need to take four passport photos with a white background.",
+qVi: "Chào bạn, tôi cần chụp 4 tấm ảnh thẻ làm hộ chiếu trên phông nền trắng.",
+aEn: "Sure! Please tuck your hair behind your ears and remove your glasses before sitting down.",
+aVi: "Được ạ! Vui lòng vén tóc gọn ra sau tai và tháo kính ra trước khi ngồi vào ghế nhé.",
+keywordsAsk: ["passport photos", "white background", "four", "id photo"],
+keywordsAns: ["tuck your hair", "ears", "remove your glasses", "glasses", "sure", "sit"]
+},
+{
+id: 685,
+subTopic: "Tiệm chụp hình 2: Chụp ảnh gia đình kỷ niệm",
+qEn: "How much does a family portrait package cost at your studio?",
+qVi: "Gói chụp ảnh chân dung gia đình tại studio của bạn có giá bao nhiêu vậy?",
+aEn: "Our family package is eighty dollars, including twenty edited digital photos and one framed print.",
+aVi: "Gói chụp gia đình bên mình giá 80 đô la, bao gồm 20 ảnh kỹ thuật số đã chỉnh sửa và 1 ảnh ép khung ạ.",
+keywordsAsk: ["family portrait", "package", "cost", "studio"],
+keywordsAns: ["eighty", "dollars", "edited", "digital photos", "framed", "80", "20"]
+},
+{
+id: 686,
+subTopic: "Tiệm chụp hình 3: Hướng dẫn tạo dáng & biểu cảm",
+qEn: "Turn your shoulders slightly to the left, tilt your chin down a bit, and smile naturally!",
+qVi: "Bạn xoay vai nhẹ sang trái, hơi cúi cằm xuống một chút và cười thật tự nhiên nhé!",
+aEn: "Like this? Let me know when you're ready to take the shot!",
+aVi: "Như thế này được chưa ạ? Báo cho tôi biết khi nào bạn sẵn sàng bấm máy nhé!",
+keywordsAsk: ["shoulders", "tilt", "chin", "smile naturally", "pose"],
+keywordsAns: ["like this", "ready", "shot", "smile", "okay", "camera"]
+},
+{
+id: 687,
+subTopic: "Tiệm chụp hình 4: In ảnh từ điện thoại / USB",
+qEn: "Can I print out some vacation photos directly from my smartphone?",
+qVi: "Tôi có thể in một vài tấm ảnh du lịch trực tiếp từ điện thoại thông minh của mình không?",
+aEn: "Yes, just send the photos to our studio Zalo or email, and we'll print them in ten minutes.",
+aVi: "Được ạ, bạn chỉ cần gửi ảnh qua Zalo hoặc email của tiệm, chúng tôi sẽ in xong trong 10 phút.",
+keywordsAsk: ["print out", "vacation photos", "smartphone", "phone"],
+keywordsAns: ["zalo", "email", "ten minutes", "print", "send", "yes", "10"]
+},
+{
+id: 688,
+subTopic: "Tiệm chụp hình 5: Yêu cầu chỉnh sửa ánh sáng / làm mịn ảnh",
+qEn: "Could you brighten the lighting slightly and remove the glare on my forehead?",
+qVi: "Bạn có thể chỉnh ánh sáng tươi hơn một chút và xóa bớt bóng dầu trên trán giúp tôi không?",
+aEn: "No problem! I will retouch the photo gently so it still looks completely natural.",
+aVi: "Không vấn đề gì! Tôi sẽ chỉnh sửa nhẹ nhàng để bức ảnh vẫn trông hoàn toàn tự nhiên.",
+keywordsAsk: ["brighten", "lighting", "glare", "retouch", "edit"],
+keywordsAns: ["retouch", "gently", "natural", "no problem", "sure", "lighting"]
+},
+{
+id: 689,
+subTopic: "Tiệm chụp hình 6: Hỏi thời gian nhận ảnh & tệp gốc",
+qEn: "When can I pick up the printed photos, and will you send me the high-resolution files?",
+qVi: "Khi nào tôi có thể lấy ảnh in, và bạn có gửi cho tôi các tệp ảnh độ phân giải cao không?",
+aEn: "You can pick them up tomorrow afternoon, and we'll send a Google Drive link with all original files.",
+aVi: "Chiều mai bạn có thể ghé lấy ảnh, và chúng tôi sẽ gửi link Google Drive chứa toàn bộ file gốc ạ.",
+keywordsAsk: ["pick up", "printed photos", "high-resolution", "files"],
+keywordsAns: ["tomorrow afternoon", "google drive", "original files", "link", "pick", "send"]
+}
+]
+},
+// =========================================================================
+// 5. CHỦ ĐỀ nn: Ở TIỆM MAY QUẦN ÁO (6 Tình huống)
+// =========================================================================
+q_nn: {
+id: "q_nn",
+title: "nn. Ở TIỆM MAY QUẦN ÁO (At the Tailor Shop)",
+items: [
+{
+id: 690,
+subTopic: "Tiệm may 1: Đặt may áo dài / vest theo số đo",
+qEn: "Hello! I would like to have a traditional Ao Dai custom-made before my trip ends.",
+qVi: "Chào bạn! Tôi muốn đặt may một bộ Áo Dài truyền thống theo số đo trước khi kết thúc chuyến đi.",
+aEn: "Welcome! We specialize in express tailoring and can finish it within forty-eight hours.",
+aVi: "Chào mừng quý khách! Tiệm chuyên may đo lấy nhanh và có thể hoàn thành trong vòng 48 giờ ạ.",
+keywordsAsk: ["ao dai", "custom-made", "tailor", "suit"],
+keywordsAns: ["express tailoring", "forty-eight hours", "finish", "welcome", "custom", "48"]
+},
+{
+id: 691,
+subTopic: "Tiệm may 2: Lên gấu quần / Cắt ngắn ống quần",
+qEn: "These trousers are a bit too long for me. Could you shorten the hem by two inches?",
+qVi: "Chiếc quần tây này hơi dài so với tôi. Bạn có thể lên gấu ngắn bớt 2 inch giúp tôi không?",
+aEn: "Sure! Please put them on so I can pin the exact length for you.",
+aVi: "Được ạ! Bạn vui lòng mặc thử vào để tôi ghim kim đánh dấu độ dài chuẩn nhé.",
+keywordsAsk: ["too long", "shorten", "hem", "trousers", "pants"],
+keywordsAns: ["put them on", "pin", "exact length", "sure", "length", "shorten"]
+},
+{
+id: 692,
+subTopic: "Tiệm may 3: Bóp eo / Sửa ôm dáng áo",
+qEn: "Can you take in the waist of this dress so it fits more snugly?",
+qVi: "Bạn có thể bóp phần eo của chiếc váy này vào để mặc ôm dáng hơn không?",
+aEn: "Yes, easily! Taking in the side seams will give it a much nicer silhouette.",
+aVi: "Dạ được, rất dễ ạ! Bóp đường may hai bên sườn sẽ giúp váy lên phom đẹp hơn nhiều.",
+keywordsAsk: ["take in", "waist", "dress", "fits", "snugly"],
+keywordsAns: ["side seams", "silhouette", "easily", "yes", "waist", "fit"]
+},
+{
+id: 693,
+subTopic: "Tiệm may 4: Thay khóa kéo bị hỏng",
+qEn: "The zipper on my winter jacket is jammed and broken. Can you replace it?",
+qVi: "Khóa kéo trên chiếc áo khoác mùa đông của tôi bị kẹt và hỏng rồi. Bạn thay khóa mới được không?",
+aEn: "Yes, we have heavy-duty metal zippers in matching colors. It will be ready tomorrow.",
+aVi: "Có ạ, tiệm có sẵn khóa kéo kim loại bền chắc cùng màu áo. Ngày mai sẽ xong ạ.",
+keywordsAsk: ["zipper", "broken", "replace", "jacket"],
+keywordsAns: ["metal zippers", "matching colors", "tomorrow", "replace", "ready", "yes"]
+},
+{
+id: 694,
+subTopic: "Tiệm may 5: Chọn chất liệu vải (Lụa, Linen, Cotton)",
+qEn: "Which fabric do you recommend for a breathable summer shirt?",
+qVi: "Bạn khuyên dùng loại vải nào để may một chiếc áo sơ mi mùa hè thoáng mát?",
+aEn: "Pure linen or soft cotton is ideal because both fabrics keep you cool in hot weather.",
+aVi: "Vải lanh nguyên chất hoặc cotton mềm là lý tưởng nhất vì cả hai đều giữ mát trong thời tiết nóng.",
+keywordsAsk: ["fabric", "breathable", "summer shirt", "recommend"],
+keywordsAns: ["linen", "cotton", "cool", "hot weather", "ideal", "soft", "fabric"]
+},
+{
+id: 695,
+subTopic: "Tiệm may 6: Thử đồ lần cuối & Nhận hàng",
+qEn: "Your custom suit is ready! Please try it on to check if the shoulders and sleeves feel comfortable.",
+qVi: "Bộ com-lê đặt may của bạn đã xong rồi! Mời bạn mặc thử xem phần vai và tay áo đã thoải mái chưa.",
+aEn: "It fits like a glove! The stitching is super neat, thank you so much!",
+aVi: "Vừa vặn như in luôn! Đường kim mũi chỉ cực kỳ sắc sảo, cảm ơn bạn rất nhiều!",
+keywordsAsk: ["try it on", "shoulders", "sleeves", "ready"],
+keywordsAns: ["fits like a glove", "stitching", "neat", "thank", "comfortable", "perfect"]
+}
+]
+},
+// =========================================================================
+// 6. CHỦ ĐỀ oo: Ở TIỆM BÁN SÁCH, BÁO (6 Tình huống)
+// =========================================================================
+q_oo: {
+id: "q_oo",
+title: "oo. Ở TIỆM BÁN SÁCH, BÁO (At the Bookstore & Newsstand)",
+items: [
+{
+id: 696,
+subTopic: "Hiệu sách 1: Tìm sách học tiếng Anh / Từ điển",
+qEn: "Excuse me, where can I find English grammar books and bilingual dictionaries?",
+qVi: "Xin lỗi, tôi có thể tìm sách ngữ pháp tiếng Anh và từ điển song ngữ ở khu vực nào ạ?",
+aEn: "They are in the Foreign Languages section on the second floor, aisle four.",
+aVi: "Sách nằm ở khu vực Ngoại ngữ trên tầng hai, dãy kệ số bốn ạ.",
+keywordsAsk: ["english grammar", "dictionaries", "where can i find", "books"],
+keywordsAns: ["foreign languages", "second floor", "aisle four", "upstairs", "section", "4"]
+},
+{
+id: 697,
+subTopic: "Hiệu sách 2: Hỏi sách bán chạy nhất (Bestsellers)",
+qEn: "What are the most popular fiction bestsellers this month?",
+qVi: "Những cuốn tiểu thuyết bán chạy nhất trong tháng này là cuốn nào vậy ạ?",
+aEn: "Our top bestsellers are displayed right on the wooden table near the entrance.",
+aVi: "Những cuốn bán chạy nhất được trưng bày ngay trên bàn gỗ gần lối vào ạ.",
+keywordsAsk: ["bestsellers", "fiction", "popular", "this month"],
+keywordsAns: ["displayed", "wooden table", "entrance", "front", "bestsellers", "table"]
+},
+{
+id: 698,
+subTopic: "Hiệu sách 3: Mua báo buổi sáng & tạp chí du lịch",
+qEn: "Do you sell today's English newspaper and travel magazines?",
+qVi: "Quầy mình có bán báo tiếng Anh số ra hôm nay và các tạp chí du lịch không?",
+aEn: "Yes, today's newspapers are on the rack by the cashier, and magazines are next to them.",
+aVi: "Có ạ, báo ra hôm nay nằm trên giá cạnh quầy thu ngân, còn tạp chí ở ngay bên cạnh.",
+keywordsAsk: ["newspaper", "travel magazines", "magazines", "sell"],
+keywordsAns: ["rack", "cashier", "magazines", "newspapers", "yes", "counter"]
+},
+{
+id: 699,
+subTopic: "Hiệu sách 4: Tìm sách thiếu nhi / truyện tranh cho bé",
+qEn: "I'm looking for colorful picture books for an eight-year-old child.",
+qVi: "Tôi đang tìm sách tranh nhiều màu sắc cho bé tám tuổi.",
+aEn: "The Children's Corner is at the back of the store with lots of illustrated storybooks.",
+aVi: "Góc Thiếu nhi nằm ở phía cuối cửa hàng với rất nhiều truyện tranh minh họa sinh động ạ.",
+keywordsAsk: ["picture books", "eight-year-old", "children", "kids"],
+keywordsAns: ["children's corner", "back of the store", "illustrated", "storybooks", "kids", "8"]
+},
+{
+id: 700,
+subTopic: "Hiệu sách 5: Hỏi bản đồ du lịch & sách hướng dẫn",
+qEn: "Do you have a folding city map and a Vietnam travel guidebook?",
+qVi: "Cửa hàng có bản đồ thành phố dạng gấp và sách cẩm nang du lịch Việt Nam không?",
+aEn: "Yes, we have the latest edition of the travel guide right here on the shelf.",
+aVi: "Có ạ, chúng tôi có ấn bản mới nhất của sách hướng dẫn du lịch ngay trên kệ này.",
+keywordsAsk: ["city map", "travel guidebook", "guidebook", "map"],
+keywordsAns: ["latest edition", "travel guide", "shelf", "right here", "yes", "map"]
+},
+{
+id: 701,
+subTopic: "Hiệu sách 6: Mua văn phòng phẩm & bọc sách miễn phí",
+qEn: "Can I also get a pack of gel pens and have these textbooks wrapped in plastic covers?",
+qVi: "Tôi có thể mua thêm một hộp bút gel và nhờ bọc bìa kiếng cho mấy cuốn sách giáo khoa này không?",
+aEn: "Sure! We offer free plastic book covers at the wrapping counter.",
+aVi: "Được chứ ạ! Chúng tôi bọc bìa sách miễn phí tại quầy đóng gói ạ.",
+keywordsAsk: ["gel pens", "wrapped", "plastic covers", "textbooks"],
+keywordsAns: ["free", "plastic", "wrapping counter", "sure", "covers", "counter"]
+}
+]
+},
+// =========================================================================
+// 7. CHỦ ĐỀ pp: Ở BƯU ĐIỆN (6 Tình huống)
+// =========================================================================
+q_pp: {
+id: "q_pp",
+title: "pp. Ở BƯU ĐIỆN (At the Post Office)",
+items: [
+{
+id: 702,
+subTopic: "Bưu điện 1: Gửi bưu phẩm quốc tế",
+qEn: "Good morning! I'd like to send this small parcel to Australia.",
+qVi: "Chào buổi sáng! Tôi muốn gửi kiện hàng nhỏ này đi Úc.",
+aEn: "Please place it on the scale so I can weigh it and calculate the postage.",
+aVi: "Vui lòng đặt kiện hàng lên cân để tôi kiểm tra trọng lượng và tính cước phí ạ.",
+keywordsAsk: ["send", "parcel", "australia", "package"],
+keywordsAns: ["scale", "weigh", "calculate", "postage", "place", "please"]
+},
+{
+id: 703,
+subTopic: "Bưu điện 2: Chọn chuyển phát nhanh hay gửi thường",
+qEn: "Would you prefer express airmail or standard shipping?",
+qVi: "Quý khách muốn chọn chuyển phát nhanh đường hàng không hay gửi thường ạ?",
+aEn: "Express airmail, please. How many days will it take to arrive?",
+aVi: "Cho tôi gửi chuyển phát nhanh hàng không nhé. Mất khoảng mấy ngày thì tới nơi ạ?",
+keywordsAsk: ["express airmail", "standard shipping", "prefer"],
+keywordsAns: ["express", "airmail", "how many days", "arrive", "fast", "please"]
+},
+{
+id: 704,
+subTopic: "Bưu điện 3: Mua tem gửi bưu thiếp",
+qEn: "How much are three international stamps for sending postcards to Europe?",
+qVi: "Ba con tem quốc tế để gửi bưu thiếp đi châu Âu giá bao nhiêu vậy ạ?",
+aEn: "Three international stamps come to four dollars and fifty cents in total.",
+aVi: "Ba con tem quốc tế có tổng giá là 4 đô la 50 xu ạ.",
+keywordsAsk: ["stamps", "postcards", "europe", "how much"],
+keywordsAns: ["four dollars", "fifty cents", "stamps", "total", "4.50", "3"]
+},
+{
+id: 705,
+subTopic: "Bưu điện 4: Mua thùng carton & băng keo đóng gói",
+qEn: "Do you sell medium cardboard boxes and packing tape here?",
+qVi: "Ở đây có bán thùng bìa cứng cỡ vừa và băng keo đóng gói không ạ?",
+aEn: "Yes, we have boxes of all sizes and tape at counter number two.",
+aVi: "Có ạ, chúng tôi có đủ các cỡ thùng và băng keo ở quầy số hai ạ.",
+keywordsAsk: ["cardboard boxes", "packing tape", "sell", "box"],
+keywordsAns: ["all sizes", "counter number two", "tape", "boxes", "yes", "2"]
+},
+{
+id: 706,
+subTopic: "Bưu điện 5: Nhận mã vận đơn theo dõi (Tracking Number)",
+qEn: "Here is your receipt. Your tracking number is printed right at the top.",
+qVi: "Biên lai của quý khách đây ạ. Mã số theo dõi vận đơn được in ngay ở phía trên cùng.",
+aEn: "Thank you! Can I track the delivery status online on your website?",
+aVi: "Cảm ơn bạn! Tôi có thể tra cứu tình trạng giao hàng trực tuyến trên trang web không?",
+keywordsAsk: ["tracking number", "receipt", "printed"],
+keywordsAns: ["track", "delivery status", "online", "website", "thank", "yes"]
+},
+{
+id: 707,
+subTopic: "Bưu điện 6: Nhận bưu phẩm gửi đến",
+qEn: "I received a notice to pick up a registered package. Here is my passport.",
+qVi: "Tôi nhận được giấy báo đến nhận một bưu kiện bảo đảm. Hộ chiếu của tôi đây ạ.",
+aEn: "Thank you! Please sign your full name on this delivery log sheet.",
+aVi: "Cảm ơn quý khách! Vui lòng ký đầy đủ họ tên vào tờ danh sách giao nhận này ạ.",
+keywordsAsk: ["pick up", "registered package", "notice", "passport"],
+keywordsAns: ["sign", "full name", "delivery log", "sheet", "thank", "here"]
+}
+]
+},
+// =========================================================================
+// 8. CHỦ ĐỀ qq: GỌI CẤP CỨU & KHẨN CẤP (6 Tình huống)
+// =========================================================================
+q_qq: {
+id: "q_qq",
+title: "qq. GỌI CẤP CỨU & KHẨN CẤP (Emergency & Ambulance)",
+items: [
+{
+id: 708,
+subTopic: "Khẩn cấp 1: Gọi xe cứu thương khi có tai nạn",
+qEn: "Emergency services, what is your emergency and exact location?",
+qVi: "Tổng đài cấp cứu xin nghe, tình huống khẩn cấp và địa chỉ chính xác của bạn là gì?",
+aEn: "Please send an ambulance immediately! A motorcyclist was just injured on Tran Hung Dao Street!",
+aVi: "Làm ơn cử xe cứu thương tới ngay lập tức! Một người đi xe máy vừa bị thương trên đường Trần Hưng Đạo!",
+keywordsAsk: ["emergency", "exact location", "services"],
+keywordsAns: ["ambulance", "immediately", "injured", "street", "accident", "help"]
+},
+{
+id: 709,
+subTopic: "Khẩn cấp 2: Mô tả tình trạng nạn nhân (Bất tỉnh / Khó thở)",
+qEn: "Is the patient conscious and breathing normally right now?",
+qVi: "Bệnh nhân hiện tại có còn tỉnh táo và thở bình thường không?",
+aEn: "He is conscious, but he is having trouble breathing and has severe chest pain.",
+aVi: "Anh ấy vẫn tỉnh táo, nhưng đang khó thở và bị đau ngực dữ dội.",
+keywordsAsk: ["conscious", "breathing", "patient"],
+keywordsAns: ["trouble breathing", "chest pain", "conscious", "breathing", "severe", "pain"]
+},
+{
+id: 710,
+subTopic: "Khẩn cấp 3: Gọi cứu hỏa khi phát hiện cháy",
+qEn: "Fire department! Where is the fire, and is anyone trapped inside?",
+qVi: "Lực lượng cứu hỏa xin nghe! Đám cháy ở đâu, và có ai bị mắc kẹt bên trong không?",
+aEn: "There is a kitchen fire on the third floor of the hotel, everyone has evacuated safely.",
+aVi: "Có một đám cháy nhà bếp ở tầng ba của khách sạn, mọi người đã sơ tán an toàn hết rồi.",
+keywordsAsk: ["fire department", "where is the fire", "trapped"],
+keywordsAns: ["kitchen fire", "third floor", "hotel", "evacuated", "safely", "fire"]
+},
+{
+id: 711,
+subTopic: "Khẩn cấp 4: Báo cảnh sát khi bị cướp giật / mất tài sản",
+qEn: "Police emergency line. What happened, and can you describe the suspect?",
+qVi: "Đường dây nóng cảnh sát xin nghe. Chuyện gì đã xảy ra, bạn có thể mô tả nghi phạm không?",
+aEn: "Someone just snatched my handbag near the night market; he was wearing a black hoodie.",
+aVi: "Có kẻ vừa giật túi xách của tôi gần chợ đêm; hắn mặc một chiếc áo khoác trùm đầu màu đen.",
+keywordsAsk: ["police", "suspect", "describe", "what happened"],
+keywordsAns: ["snatched", "handbag", "night market", "black hoodie", "stolen", "thief"]
+},
+{
+id: 712,
+subTopic: "Khẩn cấp 5: Hướng dẫn sơ cứu trong lúc chờ xe cấp cứu",
+qEn: "Keep the injured person still, apply firm pressure to stop the bleeding, and stay on the line.",
+qVi: "Hãy giữ người bị thương nằm yên, ấn chặt vào vết thương để cầm máu và giữ máy nhé.",
+aEn: "Okay, I'm pressing a clean towel against the wound now. How far away is the ambulance?",
+aVi: "Vâng, tôi đang dùng khăn sạch ép chặt vào vết thương đây. Xe cứu thương còn cách bao xa nữa ạ?",
+keywordsAsk: ["stop the bleeding", "stay on the line", "injured person"],
+keywordsAns: ["clean towel", "wound", "ambulance", "how far", "pressing", "okay"]
+},
+{
+id: 713,
+subTopic: "Khẩn cấp 6: Kêu gọi người xung quanh hỗ trợ khẩn cấp",
+qEn: "Help! Someone just fainted on the sidewalk! Does anyone here know first aid?",
+qVi: "Cứu với! Có người vừa ngất xỉu trên vỉa hè! Ở đây có ai biết sơ cứu không?",
+aEn: "I'm a doctor! Step back to give him fresh air while I check his pulse and call 115.",
+aVi: "Tôi là bác sĩ! Mọi người lùi lại cho anh ấy thoáng khí trong lúc tôi kiểm tra mạch và gọi 115.",
+keywordsAsk: ["fainted", "first aid", "help", "sidewalk"],
+keywordsAns: ["doctor", "fresh air", "pulse", "call 115", "step back", "first aid"]
+}
+]
 }
 
-        };
+       
+
+
+
+};
 
         // =========================================================================
         // 2. BIẾN TRẠNG THÁI TOÀN CỤC & WEB AUDIO API (CHUÔNG ĐÚNG / CÒI SAI)
