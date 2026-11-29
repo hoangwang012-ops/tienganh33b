@@ -198,7 +198,10 @@
     <option value="q_uu">uu. NHÀ HÀNG BUFFET </option>
     <option value="q_vv">vv. TIỆM QUẦN ÁO THỜI TRANG NỮ </option>
     <option value="q_ww">ww. TIỆM ĐÓNG GIÀY & SỬA GIÀY </option>
-    
+    <option value="q_ab">ab. TẠI PHÒNG MÁT-XA & SPA </option>
+    <option value="q_ac">ac. TẠI TIỆM BI-DA </option>
+    <option value="q_ad">ad. TẠI QUÁN NHẬU & BIA HƠI</option>
+
 
 
     <option value="q_ax">ax. GIAO TIẾP VỚI TRẺ EM </option>
@@ -8940,14 +8943,280 @@ keywordsAns: ["3-kilowatt", "inverter", "fuel-efficient", "appliances", "generat
                         aVi: "Có ạ, bên em sẽ trừ thẳng giá trị máy cũ vào giá bán, và máy mới được bảo hành phần cứng 1 năm ạ.",
                         keywordsAsk: ["trade-in", "old phone", "warranty", "cover"],
                         keywordsAns: ["deduct", "value", "one-year", "hardware warranty", "yes", "1"]
+     }
+]
+},          
+
+
+// =========================================================================
+            // 1. CHỦ ĐỀ aaa: TẠI PHÒNG MÁT-XA & SPA (8 Tình huống)
+            // =========================================================================
+            q_ab: {
+                id: "q_ab",
+                title: "ab. TẠI PHÒNG MÁT-XA & SPA (Massage & Spa)",
+                items: [
+                    {
+                        id: 770,
+                        subTopic: "Mát-xa 1: Đặt dịch vụ & Chọn gói trị liệu",
+                        qEn: "Good afternoon! Do you have an available slot for a sixty-minute full-body massage?",
+                        qVi: "Chào buổi chiều! Spa mình còn trống lịch cho gói mát-xa toàn thân 60 phút không ạ?",
+                        aEn: "Yes, we have a private room ready right now. Would you prefer Thai massage or aromatherapy oil?",
+                        aVi: "Có ạ, bên em có phòng riêng sẵn sàng ngay bây giờ. Anh/chị thích mát-xa Thái hay tinh dầu thư giãn ạ?",
+                        keywordsAsk: ["full-body massage", "sixty-minute", "available slot", "massage"],
+                        keywordsAns: ["thai massage", "aromatherapy", "oil", "private room", "ready", "yes"]
+                    },
+                    {
+                        id: 771,
+                        subTopic: "Mát-xa 2: Chọn gói mát-xa chân & ngâm thảo dược",
+                        qEn: "My feet are really sore from walking all day. Do you offer foot reflexology?",
+                        qVi: "Chân tôi đau nhức quá vì đi bộ cả ngày. Ở đây có dịch vụ bấm huyệt mát-xa chân không ạ?",
+                        aEn: "Yes! Our foot massage starts with a warm herbal foot soak followed by forty-five minutes of acupressure.",
+                        aVi: "Có ạ! Gói mát-xa chân bắt đầu bằng ngâm chân thảo dược ấm, sau đó bấm huyệt trong 45 phút ạ.",
+                        keywordsAsk: ["foot reflexology", "sore", "walking", "foot massage"],
+                        keywordsAns: ["herbal", "foot soak", "acupressure", "forty-five", "warm", "yes", "45"]
+                    },
+                    {
+                        id: 772,
+                        subTopic: "Mát-xa 3: Yêu cầu tập trung vào vùng đau mỏi (Vai, Cổ, Lưng)",
+                        qEn: "Which areas of your body would you like the therapist to focus on most?",
+                        qVi: "Anh/chị muốn kỹ thuật viên tập trung xoa bóp nhiều nhất vào vùng nào trên cơ thể ạ?",
+                        aEn: "Please focus mainly on my stiff neck, shoulders, and lower back.",
+                        aVi: "Làm ơn tập trung chủ yếu vào vùng cổ bị cứng, hai vai và thắt lưng giúp tôi nhé.",
+                        keywordsAsk: ["focus on", "areas", "therapist", "body"],
+                        keywordsAns: ["neck", "shoulders", "lower back", "stiff", "back", "focus"]
+                    },
+                    {
+                        id: 773,
+                        subTopic: "Mát-xa 4: Điều chỉnh lực ấn mạnh hay nhẹ",
+                        qEn: "How is the pressure so far? Would you like it firmer or a bit gentler?",
+                        qVi: "Lực ấn như vậy đã vừa chưa ạ? Anh/chị muốn ấn mạnh hơn hay nhẹ tay hơn một chút?",
+                        aEn: "Could you apply a little more pressure on my shoulders, please? Everywhere else is perfect.",
+                        aVi: "Bạn ấn mạnh tay hơn một chút ở phần vai giúp tôi nhé? Các chỗ khác đều hoàn hảo rồi.",
+                        keywordsAsk: ["pressure", "firmer", "gentler", "how is"],
+                        keywordsAns: ["more pressure", "shoulders", "perfect", "gentler", "firmer", "just right"]
+                    },
+                    {
+                        id: 774,
+                        subTopic: "Mát-xa 5: Chọn mùi tinh dầu & đá nóng",
+                        qEn: "Which essential oil scent would you like: lemongrass, lavender, or eucalyptus?",
+                        qVi: "Anh/chị muốn chọn mùi tinh dầu nào ạ: sả chanh, hoa oải hương hay khuynh diệp?",
+                        aEn: "Lemongrass oil, please! And I'd love to add hot stone therapy too.",
+                        aVi: "Cho tôi tinh dầu sả chanh nhé! Và tôi muốn thêm cả trị liệu đá nóng nữa.",
+                        keywordsAsk: ["essential oil", "lemongrass", "lavender", "scent"],
+                        keywordsAns: ["lemongrass", "lavender", "eucalyptus", "hot stone", "oil", "please"]
+                    },
+                    {
+                        id: 775,
+                        subTopic: "Mát-xa 6: Thay đồ & Cất giữ tư trang",
+                        qEn: "Please change into this soft bathrobe and place your valuables inside the locked wooden box.",
+                        qVi: "Mời anh/chị thay bộ áo choàng mềm này và cất đồ đạc có giá trị vào hộp gỗ có khóa nhé.",
+                        aEn: "Thank you. Should I lie face down on the massage table first?",
+                        aVi: "Cảm ơn bạn. Tôi nằm úp mặt xuống giường mát-xa trước phải không?",
+                        keywordsAsk: ["bathrobe", "valuables", "locked", "change"],
+                        keywordsAns: ["face down", "massage table", "thank", "lie", "ready", "yes"]
+                    },
+                    {
+                        id: 776,
+                        subTopic: "Mát-xa 7: Thưởng thức trà gừng sau khi mát-xa",
+                        qEn: "Your session is complete. Please enjoy a warm cup of ginger tea and fresh fruit in the lounge.",
+                        qVi: "Liệu trình của anh/chị đã hoàn tất. Mời anh/chị dùng tách trà gừng ấm và trái cây tươi ở sảnh nghỉ ạ.",
+                        aEn: "Thank you! That massage was so relaxing; my body feels completely refreshed.",
+                        aVi: "Cảm ơn bạn! Bài mát-xa thư giãn tuyệt vời; cơ thể tôi cảm thấy sảng khoái hoàn toàn.",
+                        keywordsAsk: ["ginger tea", "session is complete", "lounge", "fruit"],
+                        keywordsAns: ["relaxing", "refreshed", "thank", "wonderful", "great", "tea"]
+                    },
+                    {
+                        id: 777,
+                        subTopic: "Mát-xa 8: Thanh toán & Tiền boa cho kỹ thuật viên",
+                        qEn: "Does the bill include a service charge, or can I leave a tip directly for my therapist?",
+                        qVi: "Hóa đơn đã bao gồm phí phục vụ chưa, hay tôi có thể gửi tiền boa trực tiếp cho kỹ thuật viên?",
+                        aEn: "The service charge is not included, so you are welcome to tip your therapist directly if you're happy.",
+                        aVi: "Chưa bao gồm phí phục vụ ạ, nên anh/chị có thể gửi trực tiếp cho kỹ thuật viên nếu hài lòng ạ.",
+                        keywordsAsk: ["service charge", "leave a tip", "therapist", "bill"],
+                        keywordsAns: ["not included", "tip", "directly", "happy", "welcome", "bill"]
                     }
                 ]
-            }
-      
+            },
 
-
-
-};
+            // =========================================================================
+            // 2. CHỦ ĐỀ bbb: TẠI TIỆM BI-DA (8 Tình huống)
+            // =========================================================================
+            q_ac: {
+                id: "q_ac",
+                title: "ac. TẠI TIỆM BI-DA (At the Billiards / Pool Hall)",
+                items: [
+                    {
+                        id: 778,
+                        subTopic: "Tiệm bi-da 1: Hỏi thuê bàn bi-da & Giá tính theo giờ",
+                        qEn: "Hi! Do you have an available 8-ball pool table, and what is the hourly rate?",
+                        qVi: "Chào bạn! Quán còn bàn bi-da lỗ 8 bóng nào trống không, và giá tính theo giờ là bao nhiêu?",
+                        aEn: "Yes, Table Number 4 is free right now, and it costs six dollars per hour.",
+                        aVi: "Có ạ, bàn số 4 hiện đang trống và giá là 6 đô la mỗi tiếng ạ.",
+                        keywordsAsk: ["pool table", "hourly rate", "available", "8-ball"],
+                        keywordsAns: ["table number", "six dollars", "per hour", "free", "available", "4", "6"]
+                    },
+                    {
+                        id: 779,
+                        subTopic: "Tiệm bi-da 2: Chọn cơ bi-da thẳng & Lơ bôi đầu cơ",
+                        qEn: "Where can we pick out straight pool cues and get some blue cue chalk?",
+                        qVi: "Chúng tôi có thể chọn cơ bi-da thẳng và lấy phấn lơ xanh ở chỗ nào ạ?",
+                        aEn: "The cue rack is right next to the wall, and there are two cubes of chalk on every table.",
+                        aVi: "Giá để cơ nằm ngay sát tường, và trên mỗi bàn đều có sẵn hai viên phấn lơ ạ.",
+                        keywordsAsk: ["pool cues", "cue chalk", "straight", "pick out"],
+                        keywordsAns: ["cue rack", "wall", "two cubes", "chalk", "table", "next to"]
+                    },
+                    {
+                        id: 780,
+                        subTopic: "Tiệm bi-da 3: Mượn gậy nối dài (Rest / Bridge)",
+                        qEn: "That white cue ball is too far in the center of the table. Can you hand me the bridge stick?",
+                        qVi: "Quả bi cái màu trắng nằm xa quá ở giữa bàn. Bạn đưa giúp tôi cây gậy kê cơ (cầu nối) nhé?",
+                        aEn: "Here you go! Use the bridge rest to steady your aim for that long shot.",
+                        aVi: "Của bạn đây! Dùng gậy kê cơ để giữ chắc đường ngắm cho cú đánh xa đó nhé.",
+                        keywordsAsk: ["bridge stick", "too far", "white cue ball", "hand me"],
+                        keywordsAns: ["here you go", "bridge rest", "steady", "aim", "long shot", "shot"]
+                    },
+                    {
+                        id: 781,
+                        subTopic: "Tiệm bi-da 4: Xếp bi tam giác & Ai đánh phá bi trước",
+qEn: "Shall we flip a coin to decide who breaks the rack first in this 9-ball game?",
+qVi: "Chúng ta tung đồng xu để quyết định ai đánh cú phá bi đầu tiên trong ván 9 bóng này nhé?",
+aEn: "Sounds fair! Heads I break, tails you break.",
+aVi: "Nghe công bằng đấy! Mặt ngửa tôi phá bi, mặt sấp bạn phá bi nhé.",
+keywordsAsk: ["flip a coin", "breaks", "rack", "9-ball"],
+keywordsAns: ["sounds fair", "heads", "tails", "break", "fair", "sure"]
+},
+{
+id: 782,
+subTopic: "Tiệm bi-da 5: Khen cú đánh kỹ thuật / Đánh băng đẹp",
+qEn: "Whoa! What an incredible bank shot into the corner pocket! How did you pull that off?",
+qVi: "Chà! Cú đánh đập băng vào lỗ góc đỉnh quá! Làm sao bạn đánh được quả đó hay vậy?",
+aEn: "Thanks! I put a little backspin on the cue ball so it wouldn't scratch.",
+aVi: "Cảm ơn nhé! Mình tạo một chút độ xoáy ngược cho bi cái để nó không bị rơi xuống lỗ.",
+keywordsAsk: ["bank shot", "corner pocket", "incredible", "pull that off"],
+keywordsAns: ["backspin", "cue ball", "scratch", "thanks", "spin", "aim"]
+},
+{
+id: 783,
+subTopic: "Tiệm bi-da 6: Gọi nước uống & đồ ăn nhẹ tại bàn chơi",
+qEn: "Can we order two cold beers and a plate of salted roasted peanuts to Table 4?",
+qVi: "Cho chúng tôi gọi hai chai bia lạnh và một đĩa đậu phộng rang muối ra bàn số 4 nhé?",
+aEn: "Coming right up! Please remember not to place drinks directly on the green felt cloth.",
+aVi: "Có ngay đây ạ! Quý khách vui lòng không đặt đồ uống trực tiếp lên mặt vải nỉ xanh của bàn nhé.",
+keywordsAsk: ["cold beers", "peanuts", "table 4", "order"],
+keywordsAns: ["coming right up", "green felt", "cloth", "drinks", "table", "sure"]
+},
+{
+id: 784,
+subTopic: "Tiệm bi-da 7: Hỏi luật phạm lỗi (Đánh rơi bi cái / Chạm bi đối thủ)",
+qEn: "Oops, the cue ball went into the side pocket! Does that mean you get ball-in-hand?",
+qVi: "Ối, bi cái lọt xuống lỗ giữa rồi! Như vậy nghĩa là bạn được quyền đặt bi tự do phải không?",
+aEn: "Yes, that's a scratch! I get to place the cue ball anywhere behind the head string.",
+aVi: "Đúng rồi, đó là lỗi rơi bi cái! Tôi được đặt bi cái ở bất kỳ vị trí nào sau vạch ngang.",
+keywordsAsk: ["side pocket", "ball-in-hand", "cue ball", "oops"],
+keywordsAns: ["scratch", "place", "cue ball", "anywhere", "head string", "yes"]
+},
+{
+id: 785,
+subTopic: "Tiệm bi-da 8: Tính giờ kết thúc & Thanh toán",
+qEn: "We're done playing for tonight. Could you turn off the table light and check our total time?",
+qVi: "Tối nay chúng tôi chơi xong rồi. Bạn tắt đèn bàn và tính tổng thời gian giúp chúng tôi nhé?",
+aEn: "You played for two hours and fifteen minutes; your total including drinks is eighteen dollars.",
+aVi: "Các bạn đã chơi 2 tiếng 15 phút; tổng cộng cả đồ uống là 18 đô la ạ.",
+keywordsAsk: ["done playing", "table light", "total time", "check"],
+keywordsAns: ["two hours", "fifteen minutes", "eighteen dollars", "total", "drinks", "18", "2"]
+}
+]
+},
+// =========================================================================
+// 3. CHỦ ĐỀ ccc: TẠI QUÁN NHẬU & BIA HƠI (8 Tình huống)
+// =========================================================================
+q_ad: {
+id: "q_ad",
+title: "ad. TẠI QUÁN NHẬU & BIA HƠI (Casual Pub & Beer Garden)",
+items: [
+{
+id: 786,
+subTopic: "Quán nhậu 1: Chọn bàn ngoài trời thoáng mát & Gọi bia",
+qEn: "Let's grab a table outside in the cool breeze! How many bottles of cold beer should we start with?",
+qVi: "Chúng ta chọn một bàn ngoài trời đón gió mát nhé! Bắt đầu với mấy chai bia lạnh nào?",
+aEn: "Let's start with a bucket of six ice-cold local beers and plenty of ice cubes!",
+aVi: "Bắt đầu với một xô 6 chai bia địa phương ướp lạnh cùng thật nhiều đá viên đi!",
+keywordsAsk: ["table outside", "cool breeze", "cold beer", "how many"],
+keywordsAns: ["bucket", "six", "ice-cold", "local beers", "ice cubes", "6"]
+},
+{
+id: 787,
+subTopic: "Quán nhậu 2: Gọi các món mồi nhậu đặc trưng",
+qEn: "What tasty bar snacks and grilled dishes should we order to go with the beer?",
+qVi: "Chúng ta nên gọi những món mồi nhậu và đồ nướng ngon nào để nhâm nhi cùng bia đây?",
+aEn: "Let's get grilled octopus, crispy fried chicken wings, and steamed clams with lemongrass.",
+aVi: "Gọi mực nướng, cánh gà chiên giòn và nghêu hấp sả đi!",
+keywordsAsk: ["bar snacks", "grilled dishes", "go with the beer", "order"],
+keywordsAns: ["grilled octopus", "chicken wings", "steamed clams", "lemongrass", "crispy", "dishes"]
+},
+{
+id: 788,
+subTopic: "Quán nhậu 3: Hô khẩu hiệu cụng ly kiểu Việt Nam (1, 2, 3 Dzô!)",
+qEn: "Everyone raise your glasses! Do you know the traditional Vietnamese toast?",
+qVi: "Mọi người nâng ly lên nào! Bạn có biết câu hô chúc rượu truyền thống của Việt Nam không?",
+aEn: "Yes! Mot, hai, ba, yo! Cheers to good health and great friendship!",
+aVi: "Biết chứ! Một, hai, ba, dzô! Chúc sức khỏe và tình bạn tuyệt vời!",
+keywordsAsk: ["raise your glasses", "vietnamese toast", "cheers", "toast"],
+keywordsAns: ["mot hai ba yo", "cheers", "good health", "friendship", "yes", "yo"]
+},
+{
+id: 789,
+subTopic: "Quán nhậu 4: Khuyên bạn uống từ từ & Không ép rượu bia",
+qEn: "Whoa, don't drink too fast! Pace yourself and eat some food first.",
+qVi: "Chà, đừng uống nhanh quá! Uống từ từ thôi và ăn lót dạ một ít đồ ăn trước đã.",
+aEn: "Good advice! I'll sip slowly and grab some grilled meat right now.",
+aVi: "Lời khuyên chí lý! Tôi sẽ nhâm nhi từ từ và gắp ít thịt nướng ngay đây.",
+keywordsAsk: ["drink too fast", "pace yourself", "eat some food"],
+keywordsAns: ["sip slowly", "grilled meat", "good advice", "slowly", "eat", "right now"]
+},
+{
+id: 790,
+subTopic: "Quán nhậu 5: Gọi thêm đá viên & khăn lạnh",
+qEn: "Excuse me, could you bring us another bucket of ice and four cold towels?",
+qVi: "Em ơi, mang giúp anh thêm một xô đá viên và bốn chiếc khăn lạnh nhé?",
+aEn: "Right away, sir! Would you also like a few more bottles of beer?",
+aVi: "Có ngay đây ạ! Anh có muốn gọi thêm vài chai bia nữa không ạ?",
+keywordsAsk: ["bucket of ice", "cold towels", "bring us", "ice"],
+keywordsAns: ["right away", "more bottles", "beer", "sir", "sure", "towels"]
+},
+{
+id: 791,
+subTopic: "Quán nhậu 6: Hỏi món lẩu nóng ăn cuối buổi",
+qEn: "Are you guys still hungry? Should we order a spicy Thai seafood hotpot to finish up?",
+qVi: "Mọi người vẫn còn đói không? Chúng ta gọi thêm một nồi lẩu hải sản Thái cay để kết thúc bữa nhé?",
+aEn: "A hotpot sounds awesome! Add extra morning glory vegetables and instant noodles.",
+aVi: "Ăn lẩu nghe tuyệt đấy! Gọi thêm nhiều rau muống và mì gói nhé.",
+keywordsAsk: ["still hungry", "seafood hotpot", "hotpot", "finish up"],
+keywordsAns: ["awesome", "morning glory", "vegetables", "noodles", "hotpot", "extra"]
+},
+{
+id: 792,
+subTopic: "Quán nhậu 7: Nhắc nhở đã uống bia thì không lái xe (Gọi Grab)",
+qEn: "Since we all had a few beers tonight, nobody should drive their motorbike home!",
+qVi: "Vì tối nay tất cả chúng ta đều đã uống vài chai bia rồi, không ai được tự lái xe máy về nhé!",
+aEn: "Totally agree! Let's leave our bikes parked here and book a Grab car home safely.",
+aVi: "Hoàn toàn đồng ý! Hãy gửi xe máy lại đây và đặt xe ô tô Grab về nhà cho an toàn.",
+keywordsAsk: ["had a few beers", "drive", "motorbike home", "safe"],
+keywordsAns: ["totally agree", "parked", "grab car", "safely", "taxi", "agree"]
+},
+{
+id: 793,
+subTopic: "Quán nhậu 8: Chia tiền hóa đơn (Campuchia) & Hẹn lần sau",
+qEn: "Let's split the bill evenly among the four of us. How much is each person's share?",
+qVi: "Chúng ta chia đều hóa đơn cho bốn người nhé. Phần của mỗi người là bao nhiêu vậy?",
+aEn: "The total is forty dollars, so it's ten dollars each. Great hanging out with you guys!",
+aVi: "Tổng cộng là 40 đô la, vậy mỗi người góp 10 đô la. Tối nay tụ tập với anh em vui quá!",
+keywordsAsk: ["split the bill", "evenly", "each person", "share"],
+keywordsAns: ["forty dollars", "ten dollars", "hanging out", "total", "each", "40", "10"]
+ }
+ ]
+ }
+ };
 
         // =========================================================================
         // 2. BIẾN TRẠNG THÁI TOÀN CỤC & WEB AUDIO API (CHUÔNG ĐÚNG / CÒI SAI)
