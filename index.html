@@ -201,6 +201,9 @@
     <option value="q_ab">ab. TẠI PHÒNG MÁT-XA & SPA </option>
     <option value="q_ac">ac. TẠI TIỆM BI-DA </option>
     <option value="q_ad">ad. TẠI QUÁN NHẬU & BIA HƠI</option>
+    <option value="q_ae">ae. ĐI SIÊU THỊ & CỬA HÀNG TIỆN LỢI </option>
+    <option value="q_af">af. CÔNG NGHỆ, MẠNG XÃ HỘI & AI </option>
+    <option value="q_ag">ag. BẢO DƯỠNG XE & ĐỔ XĂNG</option>
 
 
 
@@ -9213,6 +9216,299 @@ aEn: "The total is forty dollars, so it's ten dollars each. Great hanging out wi
 aVi: "Tổng cộng là 40 đô la, vậy mỗi người góp 10 đô la. Tối nay tụ tập với anh em vui quá!",
 keywordsAsk: ["split the bill", "evenly", "each person", "share"],
 keywordsAns: ["forty dollars", "ten dollars", "hanging out", "total", "each", "40", "10"]
+ }
+]
+},
+            // =========================================================================
+            // CHỦ ĐỀ ddd: ĐI SIÊU THỊ & CỬA HÀNG TIỆN LỢI (8 Tình huống)
+            // =========================================================================
+            q_ae: {
+                id: "q_ae",
+                title: "ae. ĐI SIÊU THỊ & CỬA HÀNG TIỆN LỢI (Supermarket & Convenience Store)",
+                items: [
+                    // 1. Hỏi tìm quầy hàng theo dãy kệ (Finding Aisles)
+                    {
+                        id: 794,
+                        subTopic: "Siêu thị 1: Tìm quầy gia vị & thực phẩm khô (Finding Aisles)",
+                        qEn: "Excuse me, which aisle can I find cooking oil, fish sauce, and instant noodles in?",
+                        qVi: "Xin lỗi, tôi có thể tìm dầu ăn, nước mắm và mì gói ở dãy kệ số mấy ạ?",
+                        aEn: "They are on Aisle 5, right next to the rice and canned foods section.",
+                        aVi: "Các mặt hàng đó ở dãy số 5, ngay cạnh khu vực gạo và đồ hộp ạ.",
+                        keywordsAsk: ["which aisle", "cooking oil", "fish sauce", "instant noodles"],
+                        keywordsAns: ["aisle 5", "rice", "canned foods", "next to", "section", "5"]
+                    },
+                    // 2. Hỏi quầy thực phẩm tươi sống & hải sản (Fresh Produce & Seafood)
+                    {
+                        id: 795,
+                        subTopic: "Siêu thị 2: Quầy rau củ & thịt cá tươi (Fresh Produce)",
+                        qEn: "Where is the fresh organic produce and dairy section located?",
+                        qVi: "Khu vực rau củ hữu cơ tươi sống và các sản phẩm từ sữa nằm ở đâu vậy ạ?",
+                        aEn: "Head toward the back wall of the supermarket; the refrigerated dairy cases are on your left.",
+                        aVi: "Anh/chị đi về phía tường cuối siêu thị; tủ mát đựng sữa nằm ở phía bên tay trái ạ.",
+                        keywordsAsk: ["organic produce", "dairy section", "located", "where"],
+                        keywordsAns: ["back wall", "refrigerated", "dairy", "left", "supermarket", "wall"]
+                    },
+                    // 3. Cân đo trái cây & dán tem giá (Weighing Fruits)
+                    {
+                        id: 796,
+                        subTopic: "Siêu thị 3: Cân trái cây & dán tem mã vạch (Weighing Produce)",
+                        qEn: "Do I need to weigh these apples and bananas here before going to the checkout counter?",
+                        qVi: "Tôi có cần cân chỗ táo và chuối này ở đây trước khi ra quầy thu ngân không ạ?",
+                        aEn: "Yes, please place your bag on the weighing scale so our staff can print the barcode price sticker.",
+                        aVi: "Vâng ạ, anh/chị đặt túi lên bàn cân để nhân viên in tem mã vạch tính giá nhé.",
+                        keywordsAsk: ["weigh", "apples", "bananas", "checkout counter"],
+                        keywordsAns: ["weighing scale", "print", "barcode", "price sticker", "yes", "scale"]
+                    },
+                    // 4. Hỏi chương trình khuyến mãi Mua 1 Tặng 1 (Promotions & Deals)
+                    {
+                        id: 797,
+                        subTopic: "Siêu thị 4: Hỏi khuyến mãi & giảm giá (Buy One Get One)",
+                        qEn: "Does this 'Buy One Get One Free' promotion apply to all flavors of yogurt?",
+                        qVi: "Chương trình khuyến mãi 'Mua 1 Tặng 1' này có áp dụng cho tất cả các vị sữa chua không ạ?",
+                        aEn: "It applies to strawberry and blueberry flavors; just grab two packs and the discount is automatic.",
+                        aVi: "Áp dụng cho vị dâu tây và việt quất ạ; anh/chị cứ lấy hai lốc là máy tự động giảm giá ạ.",
+                        keywordsAsk: ["buy one get one", "promotion", "flavors", "yogurt"],
+                        keywordsAns: ["strawberry", "blueberry", "two packs", "automatic", "discount", "applies", "2"]
+                    },
+                    // 5. Hỏi thẻ tích điểm thành viên (Loyalty Membership Card)
+                    {
+                        id: 798,
+                        subTopic: "Siêu thị 5: Tích điểm thẻ thành viên (Membership Card)",
+                        qEn: "Do you have a supermarket membership card or phone number to collect reward points?",
+                        qVi: "Anh/chị có thẻ thành viên siêu thị hoặc số điện thoại để tích điểm thưởng không ạ?",
+                        aEn: "Yes, I'll type my phone number on the keypad to earn points for this purchase.",
+                        aVi: "Có ạ, tôi sẽ nhập số điện thoại lên bàn phím để tích điểm cho hóa đơn này.",
+                        keywordsAsk: ["membership card", "phone number", "reward points", "points"],
+                        keywordsAns: ["phone number", "keypad", "earn points", "purchase", "yes", "points"]
+                    },
+                    // 6. Hỏi túi bảo vệ môi trường / Túi tự hủy (Eco-Friendly Shopping Bags)
+                    {
+                        id: 799,
+                        subTopic: "Siêu thị 6: Mua túi vải tái sử dụng (Reusable Bags)",
+                        qEn: "Would you like to buy a reusable canvas shopping bag for fifty cents?",
+                        qVi: "Anh/chị có muốn mua một chiếc túi vải tái sử dụng với giá 50 xu không ạ?",
+                        aEn: "No thanks, I brought my own foldable eco-bag with me today.",
+                        aVi: "Không cảm ơn, hôm nay tôi có mang theo túi vải gấp gọn của riêng mình rồi.",
+                        keywordsAsk: ["reusable", "canvas", "shopping bag", "fifty cents"],
+                        keywordsAns: ["foldable", "eco-bag", "brought", "own", "no thanks", "bag"]
+                    },
+                    // 7. Hỏi hâm nóng đồ ăn nhanh tại cửa hàng tiện lợi (Convenience Store Microwave)
+                    {
+                        id: 800,
+                        subTopic: "Cửa hàng tiện lợi 7: Nhờ hâm nóng cơm hộp (Heating Food)",
+                        qEn: "Excuse me, could you heat up this bento lunch box in the microwave for me?",
+                        qVi: "Xin lỗi, bạn có thể hâm nóng hộp cơm trưa này trong lò vi sóng giúp tôi được không?",
+                        aEn: "Sure! It will take ninety seconds. Here are a pair of wooden chopsticks and napkins.",
+                        aVi: "Được chứ ạ! Mất khoảng 90 giây thôi. Đây là đũa gỗ và khăn giấy của bạn ạ.",
+                        keywordsAsk: ["heat up", "bento", "lunch box", "microwave"],
+                        keywordsAns: ["ninety seconds", "chopsticks", "napkins", "sure", "wooden", "90"]
+                    },
+                    // 8. Thanh toán không tiền mặt bằng mã QR / Ví điện tử (QR & Contactless Payment)
+                    {
+                        id: 801,
+                        subTopic: "Cửa hàng tiện lợi 8: Quét mã QR thanh toán (QR Payment)",
+                        qEn: "Can I pay by scanning the QR code with my banking app or tapping my phone?",
+                        qVi: "Tôi có thể thanh toán bằng cách quét mã QR trên ứng dụng ngân hàng hoặc chạm điện thoại không?",
+                        aEn: "Yes, both Apple Pay and QR bank transfers are supported right at this terminal.",
+                        aVi: "Được ạ, cả Apple Pay lẫn chuyển khoản quét mã QR đều được hỗ trợ ngay trên máy này ạ.",
+                        keywordsAsk: ["scanning", "qr code", "banking app", "tapping"],
+                        keywordsAns: ["apple pay", "qr", "bank transfers", "terminal", "supported", "yes"]
+     }
+]
+},               
+            // =========================================================================
+            // 1. CHỦ ĐỀ eee: CÔNG NGHỆ, MẠNG XÃ HỘI & AI (8 Tình huống)
+            // =========================================================================
+            q_af: {
+                id: "q_af",
+                title: "af. CÔNG NGHỆ, MẠNG XÃ HỘI & AI (Tech, Social Media & AI)",
+                items: [
+                    // 1. Sử dụng trí tuệ nhân tạo (AI) hỗ trợ công việc và học tập
+                    {
+                        id: 802,
+                        subTopic: "Công nghệ 1: Ứng dụng AI trong công việc (Using AI Tools)",
+                        qEn: "How do you use artificial intelligence tools in your daily teaching or office work?",
+                        qVi: "Bạn sử dụng các công cụ trí tuệ nhân tạo (AI) như thế nào trong việc giảng dạy hoặc làm việc hằng ngày?",
+                        aEn: "I use AI assistants to brainstorm lesson ideas, summarize articles, and practice English conversation.",
+                        aVi: "Tôi dùng trợ lý AI để lên ý tưởng bài giảng, tóm tắt bài viết và luyện giao tiếp tiếng Anh.",
+                        keywordsAsk: ["artificial intelligence", "ai", "teaching", "office work"],
+                        keywordsAns: ["brainstorm", "lesson", "summarize", "practice", "assistants", "ai", "tools"]
+                    },
+                    // 2. Mạng xã hội yêu thích nhất
+                    {
+                        id: 803,
+                        subTopic: "Công nghệ 2: Mạng xã hội thường dùng (Social Media Platforms)",
+                        qEn: "Which social media apps do you check most often to stay connected with friends?",
+                        qVi: "Bạn thường xuyên kiểm tra ứng dụng mạng xã hội nào nhất để giữ liên lạc với bạn bè?",
+                        aEn: "I mostly use Zalo for daily messaging with family and Facebook to share travel photos.",
+                        aVi: "Tôi chủ yếu dùng Zalo để nhắn tin hằng ngày với gia đình và Facebook để chia sẻ ảnh du lịch.",
+                        keywordsAsk: ["social media", "apps", "connected", "friends"],
+                        keywordsAns: ["zalo", "facebook", "instagram", "youtube", "tiktok", "messaging", "photos"]
+                    },
+                    // 3. Sự cố mạng Wi-Fi yếu / Rớt mạng
+                    {
+                        id: 804,
+                        subTopic: "Công nghệ 3: Khắc phục sự cố Wi-Fi (Wi-Fi Troubleshooting)",
+                        qEn: "My laptop keeps disconnecting from the Wi-Fi network. What should I try first?",
+                        qVi: "Laptop của tôi cứ bị ngắt kết nối khỏi mạng Wi-Fi liên tục. Tôi nên thử cách gì trước tiên?",
+                        aEn: "Try restarting the wireless router for thirty seconds or forgetting and reconnecting to the network.",
+                        aVi: "Bạn hãy thử khởi động lại bộ phát Wi-Fi trong 30 giây hoặc quên mạng rồi kết nối lại nhé.",
+                        keywordsAsk: ["disconnecting", "wi-fi", "network", "laptop"],
+                        keywordsAns: ["restarting", "router", "thirty seconds", "reconnecting", "network", "wi-fi", "30"]
+                    },
+                    // 4. Bảo mật tài khoản & Mật khẩu mạnh (Cybersecurity)
+                    {
+                        id: 805,
+                        subTopic: "Công nghệ 4: Bảo mật hai lớp (Account Security)",
+                        qEn: "How do you protect your online banking and email accounts from hackers?",
+                        qVi: "Bạn bảo vệ tài khoản ngân hàng trực tuyến và email khỏi tin tặc bằng cách nào?",
+                        aEn: "I use strong unique passwords and always enable two-factor authentication on every app.",
+                        aVi: "Tôi dùng mật khẩu mạnh riêng biệt và luôn bật xác thực hai yếu tố trên mọi ứng dụng.",
+                        keywordsAsk: ["protect", "online banking", "hackers", "security"],
+                        keywordsAns: ["two-factor", "authentication", "passwords", "strong", "enable", "security"]
+                    },
+                    // 5. Lưu trữ đám mây (Cloud Storage)
+                    {
+                        id: 806,
+                        subTopic: "Công nghệ 5: Lưu trữ Google Drive (Cloud Backup)",
+                        qEn: "Where do you back up your important teaching slides and family videos?",
+                        qVi: "Bạn sao lưu các bài giảng quan trọng và video gia đình ở đâu?",
+                        aEn: "I automatically sync everything to Google Drive so I can access my files from any device.",
+                        aVi: "Tôi tự động đồng bộ mọi thứ lên Google Drive để có thể mở tệp từ bất kỳ thiết bị nào.",
+                        keywordsAsk: ["back up", "teaching slides", "videos", "where"],
+                        keywordsAns: ["google drive", "sync", "cloud", "any device", "access", "files"]
+                    },
+                    // 6. Họp trực tuyến qua Zoom / Google Meet
+                    {
+                        id: 807,
+                        subTopic: "Công nghệ 6: Họp trực tuyến (Online Video Calls)",
+                        qEn: "Can you hear my voice clearly on this video call, or is my microphone muted?",
+                        qVi: "Bạn có nghe rõ giọng tôi trong cuộc gọi video này không, hay micro của tôi đang bị tắt tiếng?",
+                        aEn: "Your audio is crystal clear, and we can see your shared screen properly too.",
+                        aVi: "Âm thanh của bạn rất rõ nét, và chúng tôi cũng nhìn thấy màn hình chia sẻ của bạn rồi.",
+                        keywordsAsk: ["hear my voice", "video call", "microphone", "muted"],
+                        keywordsAns: ["crystal clear", "audio", "shared screen", "clearly", "screen", "hear"]
+                    },
+                    // 7. Cảnh giác tin nhắn lừa đảo (Phishing Scams)
+                    {
+                        id: 808,
+                        subTopic: "Công nghệ 7: Phòng tránh lừa đảo qua mạng (Avoiding Scams)",
+                        qEn: "I just received a strange text message with a link claiming I won a free smartphone!",
+                        qVi: "Tôi vừa nhận được một tin nhắn lạ kèm đường link thông báo tôi trúng thưởng điện thoại miễn phí!",
+                        aEn: "Don't click on that link! Delete it immediately because it is definitely a phishing scam.",
+                        aVi: "Đừng bấm vào đường link đó nhé! Xóa ngay lập tức vì đó chắc chắn là tin nhắn lừa đảo đánh cắp thông tin.",
+                        keywordsAsk: ["strange text", "link", "free smartphone", "won"],
+                        keywordsAns: ["don't click", "delete", "phishing", "scam", "immediately", "fake"]
+                    },
+                    // 8. Giảm thời gian nhìn màn hình (Digital Detox)
+                    {
+                        id: 809,
+                        subTopic: "Công nghệ 8: Cân bằng thời gian dùng điện thoại (Screen Time)",
+                        qEn: "Do you try to limit your smartphone screen time before going to sleep?",
+                        qVi: "Bạn có cố gắng hạn chế thời gian nhìn màn hình điện thoại trước khi đi ngủ không?",
+                        aEn: "Yes, I turn on Night Shift mode at 9 PM and put my phone away thirty minutes before bed.",
+                        aVi: "Có, tôi bật chế độ ánh sáng ban đêm lúc 9 giờ tối và cất điện thoại trước khi ngủ 30 phút.",
+                        keywordsAsk: ["screen time", "limit", "going to sleep", "smartphone"],
+                        keywordsAns: ["night shift", "put my phone away", "thirty minutes", "before bed", "yes", "9", "30"]
+                    }
+                ]
+            },
+
+            // =========================================================================
+            // 2. CHỦ ĐỀ fff: BẢO DƯỠNG XE & ĐỔ XĂNG (8 Tình huống)
+            // =========================================================================
+            q_ag: {
+                id: "q_ag",
+                title: "ag. BẢO DƯỠNG XE & ĐỔ XĂNG (Vehicle Maintenance & Gas Station)",
+                items: [
+                    // 1. Đổ xăng đầy bình tại trạm xăng
+                    {
+                        id: 810,
+                        subTopic: "Trạm xăng 1: Đổ đầy bình xăng (Filling Up the Tank)",
+                        qEn: "Good morning! How much petrol would you like for your motorbike today?",
+                        qVi: "Chào buổi sáng! Hôm nay anh muốn đổ bao nhiêu tiền xăng cho xe máy ạ?",
+                        aEn: "Fill it up with RON 95 unleaded petrol, please.",
+                        aVi: "Đổ đầy bình xăng không chì RON 95 giúp anh nhé.",
+                        keywordsAsk: ["how much petrol", "motorbike", "gas", "fuel"],
+                        keywordsAns: ["fill it up", "ron 95", "unleaded", "full tank", "petrol", "please"]
+                    },
+                    // 2. Kiểm tra đồng hồ về số 0 & Thanh toán tại cây xăng
+                    {
+                        id: 811,
+                        subTopic: "Trạm xăng 2: Thanh toán tiền xăng (Paying at the Pump)",
+                        qEn: "Your tank is full—that comes to four dollars. Would you like a printed receipt?",
+                        qVi: "Bình xăng đã đầy — tổng cộng hết 4 đô la ạ. Anh có cần lấy hóa đơn in không?",
+                        aEn: "No receipt needed, thank you! Can I pay by scanning the QR code?",
+                        aVi: "Không cần hóa đơn đâu, cảm ơn em! Anh thanh toán bằng cách quét mã QR được không?",
+                        keywordsAsk: ["tank is full", "four dollars", "printed receipt", "receipt"],
+                        keywordsAns: ["no receipt", "qr code", "thank", "pay", "scanning", "cash"]
+                    },
+                    // 3. Thay nhớt định kỳ cho xe máy / ô tô
+                    {
+                        id: 812,
+subTopic: "Bảo dưỡng 3: Thay dầu nhớt động cơ (Engine Oil Change)",
+qEn: "I've ridden two thousand kilometers since my last service. Could you change the engine oil?",
+qVi: "Tôi đã chạy được 2.000 cây số kể từ lần bảo dưỡng trước. Anh thay dầu nhớt động cơ giúp tôi nhé?",
+aEn: "Sure! I recommend synthetic engine oil for smoother acceleration and better heat protection.",
+aVi: "Được ạ! Em khuyên dùng nhớt tổng hợp để xe tăng tốc êm hơn và tản nhiệt tốt hơn ạ.",
+keywordsAsk: ["two thousand", "change the engine oil", "oil", "service"],
+keywordsAns: ["synthetic", "engine oil", "smoother", "protection", "sure", "oil"]
+},
+// 4. Bơm hơi lốp xe & Kiểm tra áp suất lốp
+{
+id: 813,
+subTopic: "Bảo dưỡng 4: Bơm lốp & Kiểm tra áp suất (Tire Pressure)",
+qEn: "My front tire feels a bit soft. Could you check the tire pressure and pump it up?",
+qVi: "Lốp trước của tôi cảm giác hơi non hơi. Bạn kiểm tra áp suất lốp và bơm căng giúp tôi nhé?",
+aEn: "No problem! Let me inflate both front and rear tires to the standard PSI level.",
+aVi: "Không vấn đề gì! Để em bơm cả lốp trước và lốp sau đạt đúng mức áp suất tiêu chuẩn ạ.",
+keywordsAsk: ["front tire", "soft", "tire pressure", "pump"],
+keywordsAns: ["inflate", "front and rear", "psi", "standard", "no problem", "tires"]
+},
+// 5. Vá lốp xe cán đinh (Punctured Tire Repair)
+{
+id: 814,
+subTopic: "Bảo dưỡng 5: Vá vỏ xe bị cán đinh (Flat Tire Patching)",
+qEn: "I ran over a sharp nail and my rear tire is completely flat. Can you patch it?",
+qVi: "Tôi cán phải một chiếc đinh nhọn và lốp sau xẹp lép rồi. Anh vá lại giúp tôi được không?",
+aEn: "Yes, it's a tubeless tire, so we can plug and seal the puncture in ten minutes.",
+aVi: "Được ạ, đây là lốp không săm nên bên em có thể vá nấm kín lỗ thủng trong 10 phút thôi.",
+keywordsAsk: ["nail", "rear tire", "completely flat", "patch"],
+keywordsAns: ["tubeless", "plug", "seal", "puncture", "ten minutes", "yes", "10"]
+},
+// 6. Kiểm tra phanh (thắng) xe & Tăng xích
+{
+id: 815,
+subTopic: "Bảo dưỡng 6: Chỉnh phanh & Tăng sên (Brakes & Chain)",
+qEn: "My brakes are squeaking slightly and the chain feels loose. Could you tighten them?",
+qVi: "Phanh xe tôi hơi kêu cót két và dây xích có vẻ bị chùng. Anh căn chỉnh lại giúp tôi nhé?",
+aEn: "I'll clean the brake pads, adjust the chain tension, and lubricate it with chain spray.",
+aVi: "Em sẽ vệ sinh má phanh, tăng lại độ căng của xích và xịt dầu bôi trơn cho anh nhé.",
+keywordsAsk: ["brakes", "squeaking", "chain", "loose", "tighten"],
+keywordsAns: ["brake pads", "chain tension", "lubricate", "spray", "clean", "adjust"]
+},
+// 7. Thay bình ắc quy yếu điện (Dead Battery Replacement)
+{
+id: 816,
+subTopic: "Bảo dưỡng 7: Thay bình ắc quy xe (Battery Replacement)",
+qEn: "My motorbike won't start with the electric starter this morning. Is the battery dead?",
+qVi: "Sáng nay xe máy của tôi bấm nút đề không nổ máy. Có phải bình ắc quy hết điện rồi không?",
+aEn: "Let me test the voltage. Yes, the battery is over three years old and needs to be replaced.",
+aVi: "Để em đo điện áp thử nhé. Đúng rồi ạ, bình ắc quy đã dùng hơn 3 năm và cần thay bình mới ạ.",
+keywordsAsk: ["won't start", "electric starter", "battery dead", "battery"],
+keywordsAns: ["voltage", "three years", "replaced", "new battery", "test", "3"]
+},
+// 8. Rửa xe sạch bóng sau khi bảo dưỡng (Car & Motorbike Wash)
+{
+id: 817,
+subTopic: "Bảo dưỡng 8: Rửa xe bọt tuyết (Vehicle Wash)",
+qEn: "After finishing the maintenance, could you also give my bike a foam wash?",
+qVi: "Sau khi bảo dưỡng xong, bạn rửa bọt tuyết sạch sẽ giúp chiếc xe của tôi luôn nhé?",
+aEn: "Certainly! We include a complimentary foam wash and dry with every full service.",
+aVi: "Chắc chắn rồi ạ! Bên em tặng kèm dịch vụ rửa bọt tuyết và lau khô miễn phí cho mọi gói bảo dưỡng toàn diện ạ.",
+keywordsAsk: ["finishing", "maintenance", "foam wash", "wash"],
+keywordsAns: ["complimentary", "free", "foam wash", "dry", "full service", "certainly"]
+
  }
  ]
  }
