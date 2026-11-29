@@ -181,20 +181,29 @@
     <option value="q_cc">cc. THỜI TIẾT & KHÍ HẬU </option>
     <option value="q_dd">dd. CẢM XÚC & LỜI KHEN </option>
     <option value="q_ee">ee. THỂ THAO & SỨC KHỎE </option>
-    
+    <option value="q_ff">ff. TIỆM BÁN ĐỒ ĐIỆN TỬ </option>
+    <option value="q_gg">gg. TIỆM BÁN ĐỒ ĐIỆN CƠ </option>
+    <option value="q_hh">hh. TIỆM BÁN ĐIỆN THOẠI </option>
     <option value="q_ii">ii. HỎI THĂM HÀNG XÓM </option>
-    <option value="q_kk">kk. KHI ĐI DÃ NGOẠI & CẮM TRẠ</option>
+    <option value="q_kk">kk. KHI ĐI DÃ NGOẠI & CẮM TRẠI</option>
     <option value="q_ll">ll. Ở TIỆM MỸ PHẨM </option>
     <option value="q_mm">mm. Ở TIỆM CHỤP HÌNH </option>
     <option value="q_nn">nn. Ở TIỆM MAY QUẦN ÁO </option>
     <option value="q_oo">oo. Ở TIỆM BÁN SÁCH, BÁO </option>
     <option value="q_pp">pp. Ở BƯU ĐIỆN </option>
     <option value="q_qq">qq. GỌI CẤP CỨU & KHẨN CẤP </option>
+    <option value="q_rr">rr. DỊCH VỤ TRÊN BÃI BIỂN </option>
+    <option value="q_ss">ss. KHU DU LỊCH & THAM QUAN </option>
+    <option value="q_tt">tt. QUÁN ĂN VỈA HÈ </option>
+    <option value="q_uu">uu. NHÀ HÀNG BUFFET </option>
+    <option value="q_vv">vv. TIỆM QUẦN ÁO THỜI TRANG NỮ </option>
+    <option value="q_ww">ww. TIỆM ĐÓNG GIÀY & SỬA GIÀY </option>
+    
 
 
-    <option value="q_xx">xx. GIAO TIẾP VỚI TRẺ EM </option>
-    <option value="q_yy">yy. CÁC CÂU HỎI NGẮN THƯỜNG DÙNG </option>
-    <option value="q_zz">zz. CÁC CÂU TRẢ LỜI NGẮN </option>
+    <option value="q_ax">ax. GIAO TIẾP VỚI TRẺ EM </option>
+    <option value="q_ay">ay. CÁC CÂU HỎI NGẮN THƯỜNG DÙNG </option>
+    <option value="q_az">az. CÁC CÂU TRẢ LỜI NGẮN </option>
 
 
 </select>
@@ -4259,9 +4268,9 @@ items: [
                   }
                 ]
             },
-                        q_yy: {
-                id: "q_yy",
-                title: "yy. CÁC CÂU HỎI NGẮN THƯỜNG DÙNG (Common Short Questions)",
+                        q_ay: {
+                id: "q_ay",
+                title: "ay. CÁC CÂU HỎI NGẮN THƯỜNG DÙNG (Common Short Questions)",
                 items: [
                     // 1. What happened?
                     {
@@ -4598,9 +4607,9 @@ keywordsAns: ["everything", "bill", "that's all", "no", "receipt"]
 
 
 
-                q_zz: {
-                id: "q_zz",
-                title: "zz. CÁC CÂU TRẢ LỜI NGẮN (Short Responses)",
+                q_az: {
+                id: "q_az",
+                title: "az. CÁC CÂU TRẢ LỜI NGẮN (Short Responses)",
                 items: [
                     // 1. Let's go!
                     {
@@ -6193,9 +6202,9 @@ keywordsAns: ["active", "fresh food", "positive mindset", "exercise", "daily", "
 }
 ]
 },
-            q_xx: {
-                id: "q_xx",
-                title: "xx. GIAO TIẾP VỚI TRẺ EM (Talking with Kids)",
+            q_ax: {
+                id: "q_ax",
+                title: "ax. GIAO TIẾP VỚI TRẺ EM (Talking with Kids)",
                 items: [
                     // 1. Chào hỏi, hỏi tên & đánh vần tên
                     {
@@ -6927,9 +6936,659 @@ keywordsAsk: ["fainted", "first aid", "help", "sidewalk"],
 keywordsAns: ["doctor", "fresh air", "pulse", "call 115", "step back", "first aid"]
 }
 ]
-}
+},
+            // =========================================================================
+            // 1. CHỦ ĐỀ rr: DỊCH VỤ TRÊN BÃI BIỂN (6 Tình huống)
+            // =========================================================================
+            q_rr: {
+                id: "q_rr",
+                title: "rr. DỊCH VỤ TRÊN BÃI BIỂN (Beach Services)",
+                items: [
+                    {
+                        id: 714,
+                        subTopic: "Bãi biển 1: Thuê ghế nằm & dù che nắng",
+                        qEn: "Excuse me, how much does it cost to rent two beach loungers and a sun umbrella?",
+                        qVi: "Xin lỗi, thuê hai chiếc ghế dài tắm nắng và một cây dù che trên bãi biển giá bao nhiêu ạ?",
+                        aEn: "It is five dollars for the whole afternoon, including fresh beach towels.",
+                        aVi: "Giá là 5 đô la cho cả buổi chiều, đã bao gồm khăn tắm biển sạch ạ.",
+                        keywordsAsk: ["beach loungers", "sun umbrella", "rent", "how much"],
+                        keywordsAns: ["five dollars", "afternoon", "towels", "umbrella", "loungers", "5"]
+                    },
+                    {
+                        id: 715,
+                        subTopic: "Bãi biển 2: Thuê mô tô nước (Jet Ski) / Phao chuối",
+                        qEn: "Can we rent a jet ski for thirty minutes, and do you provide life jackets?",
+                        qVi: "Chúng tôi có thể thuê mô tô nước trong 30 phút không, và bên bạn có cung cấp áo phao không?",
+                        aEn: "Yes, life jackets are mandatory and our instructor will give you a quick safety briefing first.",
+                        aVi: "Có ạ, áo phao là bắt buộc và hướng dẫn viên sẽ phổ biến nhanh quy tắc an toàn trước khi chạy.",
+                        keywordsAsk: ["jet ski", "thirty minutes", "life jackets"],
+                        keywordsAns: ["mandatory", "instructor", "safety", "life jackets", "yes", "30"]
+                    },
+                    {
+                        id: 716,
+                        subTopic: "Bãi biển 3: Thuê ván lướt sóng / Kính lặn",
+                        qEn: "Do you have beginner surfboards and snorkeling gear for rent?",
+                        qVi: "Quầy mình có cho thuê ván lướt sóng cho người mới bắt đầu và đồ lặn ống thở không?",
+                        aEn: "Sure! Foam surfboards are right over there, and we have masks and fins in all sizes.",
+                        aVi: "Chắc chắn rồi! Ván xốp tập lướt ở ngay đằng kia, và chúng tôi có kính lặn cùng chân vịt đủ kích cỡ.",
+                        keywordsAsk: ["surfboards", "snorkeling gear", "beginner", "rent"],
+                        keywordsAns: ["foam", "masks", "fins", "all sizes", "over there", "sure"]
+                    },
+                    {
+                        id: 717,
+                        subTopic: "Bãi biển 4: Hỏi khu vực tắm nước ngọt & tủ gửi đồ",
+                        qEn: "Where can I find the freshwater showers and changing rooms after swimming?",
+                        qVi: "Sau khi tắm biển xong tôi có thể tìm vòi tắm nước ngọt và phòng thay đồ ở đâu ạ?",
+                        aEn: "They are right behind the coconut drink stand, next to the public lockers.",
+                        aVi: "Khu vực đó nằm ngay phía sau quầy nước dừa, cạnh dãy tủ khóa công cộng ạ.",
+                        keywordsAsk: ["freshwater showers", "changing rooms", "after swimming"],
+                        keywordsAns: ["behind", "coconut", "stand", "lockers", "showers", "next to"]
+                    },
+                    {
+                        id: 718,
+                        subTopic: "Bãi biển 5: Gọi dừa tươi & hải sản nướng tại bãi biển",
+                        qEn: "Could you bring us two chilled fresh coconuts and a plate of grilled squid?",
+                        qVi: "Bạn có thể mang cho chúng tôi hai trái dừa tươi ướp lạnh và một đĩa mực nướng được không?",
+                        aEn: "Right away! I will bring them straight to your beach umbrella in ten minutes.",
+                        aVi: "Ngay đây ạ! Em sẽ mang thẳng ra dưới dù che của anh/chị sau 10 phút nữa.",
+                        keywordsAsk: ["fresh coconuts", "grilled squid", "bring us"],
+                        keywordsAns: ["right away", "umbrella", "ten minutes", "coconuts", "squid", "10"]
+                    },
+                    {
+                        id: 719,
+                        subTopic: "Bãi biển 6: Hỏi cảnh báo sóng lớn & cờ an toàn",
+                        qEn: "What do the red flags along the shoreline mean today?",
+                        qVi: "Những lá cờ đỏ cắm dọc bờ biển hôm nay có ý nghĩa gì vậy ạ?",
+                        aEn: "Red flags warn of strong undercurrents, so please swim only between the yellow and red flags.",
+                        aVi: "Cờ đỏ cảnh báo dòng chảy ngầm mạnh, vì vậy vui lòng chỉ bơi ở khu vực giữa cờ vàng và cờ đỏ.",
+                        keywordsAsk: ["red flags", "shoreline", "mean"],
+                        keywordsAns: ["undercurrents", "swim", "yellow", "flags", "warn", "safe"]
+                    }
+                ]
+            },
 
-       
+            // =========================================================================
+            // 2. CHỦ ĐỀ ss: KHU DU LỊCH & THAM QUAN (6 Tình huống)
+            // =========================================================================
+            q_ss: {
+                id: "q_ss",
+                title: "ss. KHU DU LỊCH & THAM QUAN (Tourist Attractions)",
+                items: [
+                    {
+                        id: 720,
+                        subTopic: "Khu du lịch 1: Mua vé vào cổng & vé xe điện",
+                        qEn: "Two adult tickets and one child ticket, please. Does the ticket include the electric shuttle tram?",
+                        qVi: "Cho tôi hai vé người lớn và một vé trẻ em. Vé này đã bao gồm xe điện trung chuyển chưa ạ?",
+                        aEn: "Yes, the electric tram runs every fifteen minutes and stops at all major scenic spots.",
+                        aVi: "Rồi ạ, xe điện chạy mỗi 15 phút và dừng ở tất cả các điểm tham quan chính.",
+                        keywordsAsk: ["adult tickets", "child ticket", "electric shuttle", "tram"],
+                        keywordsAns: ["fifteen minutes", "stops", "scenic spots", "tram", "yes", "15"]
+                    },
+                    {
+                        id: 721,
+                        subTopic: "Khu du lịch 2: Hỏi giờ biểu diễn văn nghệ / nhạc nước",
+                        qEn: "What time does the traditional folk music show start at the main stage?",
+                        qVi: "Chương trình biểu diễn nhạc dân tộc truyền thống ở sân khấu chính bắt đầu lúc mấy giờ?",
+                        aEn: "The show starts at 4:30 PM and lasts for about forty-five minutes.",
+                        aVi: "Chương trình bắt đầu lúc 4 giờ 30 chiều và kéo dài khoảng 45 phút ạ.",
+                        keywordsAsk: ["folk music show", "main stage", "what time", "start"],
+                        keywordsAns: ["4:30", "forty-five minutes", "stage", "afternoon", "starts", "45"]
+                    },
+                    {
+                        id: 722,
+                        subTopic: "Khu du lịch 3: Thuê hướng dẫn viên du lịch tại điểm",
+                        qEn: "Can we hire an English-speaking tour guide to explain the history of this ancient temple?",
+                        qVi: "Chúng tôi có thể thuê một hướng dẫn viên nói tiếng Anh để thuyết minh lịch sử ngôi đền cổ này không?",
+                        aEn: "Certainly! Our certified guide is available right now for a two-hour walking tour.",
+                        aVi: "Chắc chắn rồi ạ! Hướng dẫn viên có chứng chỉ của khu du lịch đang sẵn sàng cho tour đi bộ 2 tiếng.",
+                        keywordsAsk: ["tour guide", "english-speaking", "history", "ancient temple"],
+                        keywordsAns: ["certified", "guide", "two-hour", "walking tour", "available", "certainly", "2"]
+                    },
+                    {
+                        id: 723,
+                        subTopic: "Khu du lịch 4: Hỏi đường lên cáp treo / đài quan sát",
+                        qEn: "Which way is the cable car station to the top of the mountain?",
+                        qVi: "Lối đi tới nhà ga cáp treo lên đỉnh núi ở hướng nào vậy ạ?",
+                        aEn: "Follow the stone pathway past the flower garden; the station is right ahead.",
+                        aVi: "Bạn đi theo lối lát đá qua vườn hoa; nhà ga cáp treo ở ngay phía trước ạ.",
+                        keywordsAsk: ["cable car", "station", "mountain", "which way"],
+                        keywordsAns: ["stone pathway", "flower garden", "right ahead", "station", "follow"]
+                    },
+                    {
+                        id: 724,
+                        subTopic: "Khu du lịch 5: Thuê xe đạp đôi dạo quanh khuôn viên",
+                        qEn: "Where can we rent a tandem bicycle to ride around the eco-park?",
+                        qVi: "Chúng tôi có thể thuê xe đạp đôi để đạp dạo quanh công viên sinh thái ở đâu ạ?",
+                        aEn: "You can rent one at the rental kiosk near the waterfall bridge with your ID card.",
+                        aVi: "Bạn có thể thuê tại ki-ốt cho thuê gần cầu thác nước bằng giấy tờ tùy thân ạ.",
+                        keywordsAsk: ["tandem bicycle", "eco-park", "rent", "where"],
+                        keywordsAns: ["rental kiosk", "waterfall bridge", "id card", "bicycle", "near"]
+                    },
+                    {
+                        id: 725,
+                        subTopic: "Khu du lịch 6: Hỏi giờ chuyến xe buýt cuối rời khu du lịch",
+                        qEn: "What time does the last shuttle bus leave the resort gate back to downtown?",
+qVi: "Chuyến xe buýt trung chuyển cuối cùng rời cổng khu du lịch về trung tâm thành phố lúc mấy giờ?",
+aEn: "The last bus departs at 7:00 PM sharp, so please be at the gate ten minutes early.",
+aVi: "Chuyến cuối khởi hành đúng 7 giờ tối, vì vậy quý khách vui lòng có mặt ở cổng trước 10 phút.",
+keywordsAsk: ["last shuttle bus", "leave", "resort gate", "downtown"],
+keywordsAns: ["7:00 pm", "seven", "ten minutes early", "gate", "departs", "7", "10"]
+}
+]
+},
+// =========================================================================
+// 3. CHỦ ĐỀ tt: QUÁN ĂN VỈA HÈ (6 Tình huống)
+// =========================================================================
+q_tt: {
+id: "q_tt",
+title: "tt. QUÁN ĂN VỈA HÈ (Street Food & Sidewalk Eatery)",
+items: [
+{
+id: 726,
+subTopic: "Quán vỉa hè 1: Hỏi món đặc sản bán tại xe đẩy / quán vỉa hè",
+qEn: "Hi! What delicious street food dishes are you serving tonight?",
+qVi: "Chào cô/chú! Tối nay quán vỉa hè mình đang bán những món ngon gì vậy ạ?",
+aEn: "We have freshly grilled pork skewers, crispy Vietnamese pancakes, and hot beef noodle soup.",
+aVi: "Quán có thịt xiên nướng nóng hổi, bánh xèo giòn rụm và phở bò nóng đây cháu.",
+keywordsAsk: ["street food", "serving", "tonight", "dishes"],
+keywordsAns: ["grilled pork", "skewers", "pancakes", "noodle soup", "freshly", "hot"]
+},
+{
+id: 727,
+subTopic: "Quán vỉa hè 2: Kéo ghế nhựa ngồi vỉa hè & gọi món",
+qEn: "Can we pull up two plastic stools by that low table and order two bowls of Bun Rieu?",
+qVi: "Chúng tôi có thể kéo hai chiếc ghế nhựa ngồi bên bàn thấp kia và gọi hai tô Bún Riêu không?",
+aEn: "Please have a seat! Your steaming bowls of Bun Rieu will be ready in three minutes.",
+aVi: "Mời hai bạn ngồi tự nhiên! Hai tô bún riêu nóng hổi sẽ có ngay sau 3 phút nữa.",
+keywordsAsk: ["plastic stools", "low table", "order", "bowls"],
+keywordsAns: ["have a seat", "steaming", "three minutes", "ready", "seat", "3"]
+},
+{
+id: 728,
+subTopic: "Quán vỉa hè 3: Tùy chỉnh rau sống, ớt & chanh",
+qEn: "Could you add extra fresh herbs and lime, and hold the chili peppers please?",
+qVi: "Cô cho thêm nhiều rau sống và chanh, nhưng đừng bỏ ớt cay giúp cháu nhé?",
+aEn: "No problem! I'll put the chili sauce on the side so you can adjust the spiciness yourself.",
+aVi: "Được chứ! Cô sẽ để riêng tương ớt bên ngoài để cháu tự nêm độ cay theo ý thích.",
+keywordsAsk: ["fresh herbs", "lime", "chili peppers", "spicy"],
+keywordsAns: ["on the side", "chili sauce", "adjust", "spiciness", "no problem", "herbs"]
+},
+{
+id: 729,
+subTopic: "Quán vỉa hè 4: Gọi trà đá miễn phí & khăn lạnh",
+qEn: "Excuse me, could we get two glasses of iced tea and some wet tissues?",
+qVi: "Xin lỗi, cho chúng tôi xin hai ly trà đá và mấy cái khăn giấy ướt nhé?",
+aEn: "Here you go! Iced tea is complimentary here, and tissues are in the basket on your table.",
+aVi: "Của bạn đây! Trà đá ở quán miễn phí, còn khăn giấy ở trong rổ trên bàn bạn nhé.",
+keywordsAsk: ["iced tea", "wet tissues", "glasses"],
+keywordsAns: ["complimentary", "free", "basket", "table", "here you go", "tissues"]
+},
+{
+id: 730,
+subTopic: "Quán vỉa hè 5: Hỏi mua mang về (Gói hộp mang đi)",
+qEn: "That banh mi was amazing! Can I get two more wrapped to take away?",
+qVi: "Bánh mì ngon xuất sắc luôn! Cho tôi mua thêm hai ổ gói mang về nhé?",
+aEn: "Sure! I'll pack the pickled vegetables separately so the bread stays super crispy.",
+aVi: "Chắc chắn rồi! Tôi sẽ gói riêng đồ chua để vỏ bánh mì giữ được độ giòn rụm nhé.",
+keywordsAsk: ["wrapped", "take away", "two more", "banh mi"],
+keywordsAns: ["pickled", "separately", "crispy", "pack", "sure", "bread"]
+},
+{
+id: 731,
+subTopic: "Quán vỉa hè 6: Hỏi giá bình dân & thanh toán tiền mặt",
+qEn: "How much is our total for everything? Do you take small cash bills?",
+qVi: "Tất cả của chúng tôi hết bao nhiêu tiền ạ? Quán có nhận tiền lẻ không?",
+aEn: "Everything comes to only four dollars. Small cash bills are always welcome!",
+aVi: "Tất cả chỉ hết 4 đô la thôi. Tiền mặt mệnh giá nhỏ lúc nào quán cũng hoan nghênh!",
+keywordsAsk: ["total", "small cash", "bills", "how much"],
+keywordsAns: ["four dollars", "welcome", "cash", "only", "total", "4"]
+}
+]
+},
+// =========================================================================
+// 4. CHỦ ĐỀ uu: NHÀ HÀNG BUFFET (6 Tình huống)
+// =========================================================================
+q_uu: {
+id: "q_uu",
+title: "uu. NHÀ HÀNG BUFFET (Buffet Restaurant)",
+items: [
+{
+id: 732,
+subTopic: "Buffet 1: Hỏi giá vé buffet người lớn & trẻ em",
+qEn: "Good evening! How much is the seafood dinner buffet per person?",
+qVi: "Chào buổi tối! Giá vé buffet hải sản buổi tối cho mỗi người là bao nhiêu ạ?",
+aEn: "It is twenty-five dollars per adult, and children under 1.2 meters eat at half price.",
+aVi: "Giá là 25 đô la mỗi người lớn, và trẻ em cao dưới 1m2 được tính nửa giá ạ.",
+keywordsAsk: ["dinner buffet", "per person", "how much", "seafood"],
+keywordsAns: ["twenty-five", "adult", "half price", "children", "meters", "25"]
+},
+{
+id: 733,
+subTopic: "Buffet 2: Hỏi đồ uống đã bao gồm trong vé chưa",
+qEn: "Are soft drinks, fruit juices, and beer included in the buffet price?",
+qVi: "Nước ngọt, nước ép trái cây và bia đã bao gồm trong giá vé buffet chưa ạ?",
+aEn: "Soft drinks and juices are unlimited, while draft beer is an extra three dollars.",
+aVi: "Nước ngọt và nước ép được dùng không giới hạn, còn bia tươi tính thêm 3 đô la ạ.",
+keywordsAsk: ["soft drinks", "included", "buffet price", "beer"],
+keywordsAns: ["unlimited", "extra", "three dollars", "juices", "draft beer", "3"]
+},
+{
+id: 734,
+subTopic: "Buffet 3: Hỏi vị trí các quầy thức ăn (Sushi, Nướng, Tráng miệng)",
+qEn: "Where are the grilled seafood counter and the dessert station located?",
+qVi: "Quầy hải sản nướng và khu vực đồ tráng miệng nằm ở phía nào vậy ạ?",
+aEn: "The live grill station is on the outdoor terrace, and desserts are right next to the fountain.",
+aVi: "Quầy nướng trực tiếp nằm ở sân thượng ngoài trời, còn đồ tráng miệng ở ngay cạnh đài phun nước ạ.",
+keywordsAsk: ["grilled seafood", "dessert station", "located", "where"],
+keywordsAns: ["terrace", "outdoor", "fountain", "next to", "station", "grill"]
+},
+{
+id: 735,
+subTopic: "Buffet 4: Nhờ đầu bếp chế biến món nóng tại quầy (Live Cooking)",
+qEn: "Excuse me, chef! Could you grill these fresh prawns and oysters with garlic butter for me?",
+qVi: "Xin lỗi đầu bếp! Anh có thể nướng giúp tôi mấy con tôm tươi và hàu với bơ tỏi được không?",
+aEn: "Certainly! Please leave your table number clip here, and we'll bring the platter to your table.",
+aVi: "Chắc chắn rồi ạ! Quý khách vui lòng kẹp thẻ số bàn ở đây, nhân viên sẽ mang đĩa ra tận bàn.",
+keywordsAsk: ["chef", "grill", "prawns", "oysters", "garlic butter"],
+keywordsAns: ["table number", "clip", "platter", "bring", "certainly", "table"]
+},
+{
+id: 736,
+subTopic: "Buffet 5: Quy định không lãng phí thức ăn",
+qEn: "Is there a time limit for dining, and is there a charge for leftover food?",
+qVi: "Nhà hàng có giới hạn thời gian ăn không, và có tính phí nếu để thừa thức ăn không ạ?",
+aEn: "You have two hours to enjoy your meal, and we kindly ask guests to take only what they can finish.",
+aVi: "Quý khách có 2 tiếng để dùng bữa, và nhà hàng mong quý khách chỉ lấy lượng thức ăn vừa đủ dùng hết.",
+keywordsAsk: ["time limit", "leftover food", "charge", "waste"],
+keywordsAns: ["two hours", "finish", "kindly", "limit", "enjoy", "2"]
+},
+{
+id: 737,
+subTopic: "Buffet 6: Nhờ dọn đĩa đã dùng xong trên bàn",
+qEn: "Excuse me, could you clear these empty plates so we have space for dessert?",
+qVi: "Xin lỗi, bạn có thể dọn giúp mấy chiếc đĩa rỗng này để chúng tôi có chỗ để đồ tráng miệng không?",
+aEn: "Of course! Let me clear them right away and bring you clean dessert forks.",
+aVi: "Dạ vâng! Để em dọn ngay và mang nĩa sạch dùng món tráng miệng ra cho anh/chị ạ.",
+keywordsAsk: ["clear", "empty plates", "space", "dessert"],
+keywordsAns: ["right away", "clean", "forks", "of course", "clear", "plates"]
+}
+]
+},
+// =========================================================================
+// 5. CHỦ ĐỀ vv: TIỆM QUẦN ÁO THỜI TRANG NỮ (6 Tình huống)
+// =========================================================================
+q_vv: {
+id: "q_vv",
+title: "vv. TIỆM QUẦN ÁO THỜI TRANG NỮ (Women's Fashion Boutique)",
+items: [
+{
+id: 738,
+subTopic: "Thời trang nữ 1: Tìm váy đầm dự tiệc / dạo phố",
+qEn: "Hi! I'm looking for a floral maxi dress suitable for a beach dinner party.",
+qVi: "Chào bạn! Tôi đang tìm một chiếc đầm maxi họa tiết hoa phù hợp cho bữa tiệc tối trên biển.",
+aEn: "We just received our new summer collection! This pastel chiffon dress would look gorgeous on you.",
+aVi: "Bên em vừa về bộ sưu tập mùa hè mới! Chiếc đầm voan màu pastel này mặc lên sẽ rất sang ạ.",
+keywordsAsk: ["maxi dress", "floral", "dinner party", "looking for"],
+keywordsAns: ["summer collection", "pastel", "chiffon", "gorgeous", "dress", "new"]
+},
+{
+id: 739,
+subTopic: "Thời trang nữ 2: Hỏi tư vấn phối đồ (Áo kiểu & Chân váy)",
+qEn: "What kind of skirt or trousers would pair well with this white silk blouse?",
+qVi: "Chiếc áo kiểu lụa trắng này nên phối với chân váy hay quần tây kiểu nào thì đẹp ạ?",
+aEn: "It pairs effortlessly with a high-waisted pleated midi skirt or tailored beige trousers.",
+aVi: "Áo này phối cực kỳ ăn ý với chân váy xếp ly dáng dài cạp cao hoặc quần tây ống suông màu be ạ.",
+keywordsAsk: ["pair well", "silk blouse", "skirt", "match"],
+keywordsAns: ["high-waisted", "pleated", "midi skirt", "beige", "trousers", "pairs"]
+},
+{
+id: 740,
+subTopic: "Thời trang nữ 3: Hỏi cỡ nhỏ hơn / lớn hơn trong phòng thử đồ",
+qEn: "This medium size feels a bit loose around the shoulders. Do you have a size small?",
+qVi: "Cỡ M này phần vai hơi rộng một chút. Cửa hàng còn cỡ S không ạ?",
+aEn: "Let me grab a size small for you right now so you can compare the fit.",
+aVi: "Để em lấy ngay cỡ S cho chị mặc thử so sánh độ ôm dáng nhé.",
+keywordsAsk: ["medium size", "loose", "size small", "shoulders"],
+keywordsAns: ["size small", "right now", "compare", "fit", "grab", "small"]
+},
+{
+id: 741,
+subTopic: "Thời trang nữ 4: Hỏi cách giặt ủi chất liệu lụa / len mỏng",
+qEn: "Can I wash this delicate lace dress in a washing machine?",
+qVi: "Chiếc váy ren mỏng này tôi có thể giặt bằng máy giặt được không?",
+aEn: "We recommend gentle hand washing in cold water and hanging it to air dry in the shade.",
+aVi: "Bên em khuyên chị nên giặt tay nhẹ nhàng bằng nước lạnh và phơi khô tự nhiên trong bóng râm ạ.",
+keywordsAsk: ["washing machine", "lace dress", "wash", "delicate"],
+keywordsAns: ["hand washing", "cold water", "air dry", "shade", "gentle", "recommend"]
+},
+{
+id: 742,
+subTopic: "Thời trang nữ 5: Hỏi chính sách đổi trả hàng",
+qEn: "If I buy this blazer as a gift for my sister, can she exchange it for another size?",
+qVi: "Nếu tôi mua chiếc áo khoác blazer này tặng em gái, em tôi có thể đổi sang cỡ khác được không?",
+aEn: "Yes, she can exchange it within seven days as long as the price tag is still attached.",
+aVi: "Được ạ, chị ấy có thể đổi trong vòng 7 ngày miễn là vẫn còn nguyên tem mác trên áo.",
+keywordsAsk: ["blazer", "gift", "exchange", "another size"],
+keywordsAns: ["seven days", "price tag", "attached", "exchange", "yes", "7"]
+},
+{
+id: 743,
+subTopic: "Thời trang nữ 6: Chọn phụ kiện túi xách & thắt lưng đi kèm",
+qEn: "Do you have a small crossbody bag that matches this navy blue jumpsuit?",
+qVi: "Tiệm có mẫu túi đeo chéo nhỏ nào hợp với bộ jumpsuit xanh navy này không?",
+aEn: "This cream leather crossbody bag with a gold chain strap complements navy blue beautifully!",
+aVi: "Chiếc túi da đeo chéo màu kem dây xích vàng này phối với xanh navy cực kỳ tôn dáng ạ!",
+keywordsAsk: ["crossbody bag", "matches", "navy blue", "jumpsuit"],
+keywordsAns: ["cream", "leather", "gold chain", "complements", "beautifully", "bag"]
+}
+]
+},
+// =========================================================================
+// 6. CHỦ ĐỀ ww: TIỆM ĐÓNG GIÀY & SỬA GIÀY (6 Tình huống)
+// =========================================================================
+q_ww: {
+id: "q_ww",
+title: "ww. TIỆM ĐÓNG GIÀY & SỬA GIÀY (Shoemaker & Cobbler)",
+items: [
+{
+id: 744,
+subTopic: "Tiệm giày 1: Đặt đóng giày da thủ công theo cỡ chân",
+qEn: "Hello! My feet are quite wide, so I'd like to have a pair of leather loafers custom-made.",
+qVi: "Chào bác thợ! Bàn chân tôi khá bè ngang nên tôi muốn đặt đóng một đôi giày lười da thủ công.",
+aEn: "Step onto this paper so I can trace your foot outline and measure your arch width.",
+aVi: "Mời bạn đặt chân lên tờ giấy này để tôi vẽ khung bàn chân và đo bề ngang mu bàn chân nhé.",
+keywordsAsk: ["custom-made", "leather loafers", "wide", "feet"],
+keywordsAns: ["paper", "trace", "outline", "measure", "width", "step"]
+},
+{
+id: 745,
+subTopic: "Tiệm giày 2: Thay đế giày bị mòn / Bong keo",
+qEn: "The rubber sole on my favorite running shoes is coming unglued. Can you repair it?",
+qVi: "Phần đế cao su của đôi giày chạy bộ yêu thích của tôi bị bong keo rồi. Bác sửa giúp tôi được không?",
+aEn: "Yes, I will clean off the old glue, apply industrial adhesive, and stitch around the sole for extra strength.",
+aVi: "Được chứ, tôi sẽ làm sạch lớp keo cũ, dán keo chuyên dụng và khâu viền quanh đế cho thật chắc.",
+keywordsAsk: ["rubber sole", "unglued", "repair", "running shoes"],
+keywordsAns: ["adhesive", "stitch", "sole", "strength", "clean", "glue", "yes"]
+},
+{
+id: 746,
+subTopic: "Tiệm giày 3: Thay gót giày cao gót",
+qEn: "Can you replace the worn-out heel tips on these high heels?",
+qVi: "Bác có thể thay giúp tôi phần gót nhọn bị mòn trên đôi giày cao gót này không?",
+aEn: "Sure! It only takes fifteen minutes to fit new quiet rubber heel tips.",
+aVi: "Chắc chắn rồi! Chỉ mất 15 phút để đóng cặp gót cao su mới đi êm chân thôi.",
+keywordsAsk: ["heel tips", "high heels", "worn-out", "replace"],
+keywordsAns: ["fifteen minutes", "rubber", "heel tips", "fit", "sure", "15"]
+},
+{
+id: 747,
+subTopic: "Tiệm giày 4: Nong rộng giày da bị chật mũi",
+qEn: "These new dress shoes pinch my toes a little. Can you stretch them slightly?",
+qVi: "Đôi giày tây mới này hơi kích mũi ngón chân một chút. Bác có thể nong rộng ra một tí không?",
+aEn: "Yes, I can put them on a wooden shoe stretcher overnight with leather softening spray.",
+aVi: "Được ạ, tôi sẽ đặt giày lên khuôn nong bằng gỗ qua đêm kèm dung dịch làm mềm da.",
+keywordsAsk: ["pinch", "toes", "stretch", "dress shoes"],
+keywordsAns: ["wooden", "stretcher", "overnight", "softening", "spray", "yes"]
+},
+{
+id: 748,
+subTopic: "Tiệm giày 5: Đánh xi & Làm sạch giày da lộn",
+qEn: "Could you polish these brown leather boots and restore their shine?",
+qVi: "Bác có thể đánh xi đôi bốt da màu nâu này và phục hồi lại độ bóng giúp tôi không?",
+aEn: "Of course! I'll condition the leather first and buff it with matching brown wax polish.",
+aVi: "Tất nhiên rồi! Tôi sẽ dưỡng ẩm da trước rồi đánh bóng bằng xi sáp màu nâu đồng màu.",
+keywordsAsk: ["polish", "brown leather", "boots", "shine"],
+keywordsAns: ["condition", "leather", "buff", "wax polish", "brown", "of course"]
+},
+{
+id: 749,
+subTopic: "Tiệm giày 6: Chọn chất liệu da bò thật & màu chỉ may",
+qEn: "What kind of genuine leather do you have available for custom sandals?",
+qVi: "Tiệm hiện có những loại da thật nào để đóng dép xăng-đan đặt riêng ạ?",
+aEn: "We have full-grain cowhide in tan, dark brown, and classic black.",
+aVi: "Tiệm có da bò nguyên tấm với các màu nâu bò, nâu trầm và đen cổ điển ạ.",
+keywordsAsk: ["genuine leather", "custom sandals", "available"],
+keywordsAns: ["cowhide", "tan", "dark brown", "black", "full-grain", "leather"]
+}
+]
+},
+// =========================================================================
+// 7. CHỦ ĐỀ xx: TIỆM BÁN ĐỒ ĐIỆN TỬ (6 Tình huống)
+// =========================================================================
+q_ff: {
+id: "q_ff",
+title: "ff. TIỆM BÁN ĐỒ ĐIỆN TỬ (Electronics Store)",
+items: [
+{
+id: 750,
+subTopic: "Điện tử 1: Tư vấn mua máy tính xách tay (Laptop)",
+qEn: "I'm looking for a lightweight laptop with long battery life for teaching and office work.",
+qVi: "Tôi đang tìm một chiếc laptop mỏng nhẹ có thời lượng pin trâu để giảng dạy và làm việc văn phòng.",
+aEn: "This 14-inch ultrabook weighs only 1.2 kilograms and lasts up to twelve hours on a single charge.",
+aVi: "Mẫu ultrabook 14 inch này chỉ nặng 1,2 kg và pin dùng liên tục tới 12 tiếng mỗi lần sạc ạ.",
+keywordsAsk: ["lightweight laptop", "battery life", "teaching", "office"],
+keywordsAns: ["14-inch", "ultrabook", "kilograms", "twelve hours", "charge", "1.2", "12"]
+},
+{
+id: 751,
+subTopic: "Điện tử 2: Mua tai nghe chống ồn / Loa Bluetooth",
+qEn: "Do you have wireless noise-canceling headphones for studying and traveling?",
+qVi: "Cửa hàng có tai nghe không dây chống ồn để học tập và đi du lịch không?",
+aEn: "Yes, this model blocks out ambient noise and supports fast charging via USB-C.",
+aVi: "Có ạ, mẫu này khử tiếng ồn xung quanh rất tốt và hỗ trợ sạc nhanh qua cổng USB-C.",
+keywordsAsk: ["noise-canceling", "headphones", "wireless"],
+keywordsAns: ["ambient noise", "fast charging", "usb-c", "blocks", "yes", "wireless"]
+},
+{
+id: 752,
+subTopic: "Điện tử 3: Mua pin sạc dự phòng mang lên máy bay",
+qEn: "Is this 10,000mAh power bank allowed in carry-on luggage on airplanes?",
+qVi: "Cục sạc dự phòng 10.000mAh này có được phép mang theo hành lý xách tay lên máy bay không?",
+aEn: "Yes, it meets all airline safety standards and has clear capacity markings printed on the back.",
+aVi: "Được ạ, sản phẩm đạt đầy đủ tiêu chuẩn an toàn hàng không và có in rõ thông số dung lượng ở mặt sau.",
+keywordsAsk: ["power bank", "carry-on", "airplanes", "allowed"],
+keywordsAns: ["airline", "safety standards", "markings", "yes", "allowed", "capacity"]
+},
+{
+id: 753,
+subTopic: "Điện tử 4: Hỏi mua ổ cắm chuyển đổi đa năng (Travel Adapter)",
+qEn: "I'm traveling to Europe next month. Do you sell universal travel power adapters?",
+qVi: "Tháng tới tôi đi du lịch châu Âu. Tiệm có bán ổ cắm chuyển đổi điện đa năng không?",
+aEn: "Yes, this universal adapter works in over 150 countries and includes two USB ports.",
+aVi: "Có ạ, bộ chuyển đổi đa năng này dùng được ở hơn 150 quốc gia và tích hợp sẵn hai cổng sạc USB.",
+keywordsAsk: ["universal", "travel", "adapters", "europe"],
+keywordsAns: ["150 countries", "usb ports", "adapter", "yes", "universal", "150"]
+},
+{
+id: 754,
+subTopic: "Điện tử 5: Hỏi chính sách bảo hành chính hãng",
+qEn: "How long is the manufacturer's warranty on this smart TV?",
+qVi: "Chiếc TV thông minh này được bảo hành chính hãng trong bao lâu vậy ạ?",
+aEn: "It comes with a two-year official warranty and free home installation.",
+aVi: "Sản phẩm đi kèm bảo hành chính hãng 2 năm và miễn phí lắp đặt tại nhà ạ.",
+keywordsAsk: ["warranty", "smart tv", "how long"],
+keywordsAns: ["two-year", "official warranty", "installation", "free", "years", "2"]
+},
+{
+id: 755,
+subTopic: "Điện tử 6: Mua thẻ nhớ & dây cáp sạc nhanh",
+qEn: "Could you recommend a durable braided charging cable for my smartphone?",
+qVi: "Bạn giới thiệu giúp tôi một sợi cáp sạc bọc dù bền chắc cho điện thoại thông minh nhé?",
+aEn: "This nylon-braided fast-charging cable resists tangling and supports 65-watt power delivery.",
+aVi: "Sợi cáp sạc nhanh bọc dù nylon này chống rối dây và hỗ trợ công suất sạc tới 65W ạ.",
+keywordsAsk: ["charging cable", "braided", "durable", "smartphone"],
+keywordsAns: ["nylon-braided", "tangling", "65-watt", "fast-charging", "cable", "65"]
+}
+]
+},
+// =========================================================================
+// 8. CHỦ ĐỀ yy: TIỆM BÁN ĐỒ ĐIỆN CƠ (6 Tình huống)
+// =========================================================================
+q_gg: {
+id: "q_gg",
+title: "gg. TIỆM BÁN ĐỒ ĐIỆN CƠ (Electromechanical & Hardware Store)",
+items: [
+{
+id: 756,
+subTopic: "Điện cơ 1: Mua máy bơm nước gia đình / tưới vườn",
+qEn: "I need a quiet centrifugal water pump to pump water up to a third-floor rooftop tank.",
+qVi: "Tôi cần mua một chiếc máy bơm nước ly tâm chạy êm để bơm nước lên bồn trên sân thượng tầng ba.",
+aEn: "This 750-watt copper-wound water pump has strong head pressure and runs very quietly.",
+aVi: "Chiếc máy bơm dây đồng công suất 750W này có cột áp đẩy cao khỏe và chạy rất êm ạ.",
+keywordsAsk: ["water pump", "third-floor", "tank", "quiet"],
+keywordsAns: ["750-watt", "copper-wound", "pressure", "quietly", "pump", "750"]
+},
+{
+id: 757,
+subTopic: "Điện cơ 2: Mua máy khoan cầm tay & mũi khoan bê tông",
+qEn: "Do you sell cordless hammer drills with a full set of masonry drill bits?",
+qVi: "Cửa hàng có bán máy khoan búa dùng pin kèm theo đầy đủ bộ mũi khoan tường bê tông không?",
+aEn: "Yes, this 20-volt brushless drill kit includes two lithium batteries, a charger, and 15 drill bits.",
+aVi: "Có ạ, bộ máy khoan không chổi than 20V này gồm hai pin lithium, một bộ sạc và 15 mũi khoan.",
+keywordsAsk: ["hammer drills", "cordless", "drill bits", "masonry"],
+keywordsAns: ["brushless", "lithium batteries", "charger", "drill bits", "yes", "20", "15"]
+},
+{
+id: 758,
+subTopic: "Điện cơ 3: Mua ổn áp bảo vệ thiết bị điện",
+qEn: "The voltage in our area drops in the evening. Which automatic voltage stabilizer should I buy?",
+qVi: "Điện áp ở khu vực nhà tôi hay bị sụt vào buổi tối. Tôi nên mua loại ổn áp tự động nào?",
+aEn: "A 10kVA servo voltage stabilizer will protect your air conditioners, fridge, and entire house.",
+aVi: "Một chiếc ổn áp 10kVA sẽ bảo vệ tốt cho máy điều hòa, tủ lạnh và toàn bộ thiết bị trong nhà ạ.",
+keywordsAsk: ["voltage", "stabilizer", "drops", "evening"],
+keywordsAns: ["10kva", "servo", "protect", "air conditioners", "fridge", "stabilizer", "10"]
+},
+{
+id: 759,
+subTopic: "Điện cơ 4: Mua máy cắt cầm tay / Máy mài góc",
+qEn: "I'm looking for a compact angle grinder for cutting metal pipes and polishing wood.",
+qVi: "Tôi đang tìm một chiếc máy mài góc cầm tay nhỏ gọn để cắt ống kim loại và chà nhám gỗ.",
+aEn: "This 850-watt angle grinder features a safety paddle switch and comes with five cutting discs.",
+aVi: "Máy mài góc 850W này có công tắc bóp an toàn và đi kèm năm lưỡi cắt ạ.",
+keywordsAsk: ["angle grinder", "cutting metal", "polishing", "grinder"],
+keywordsAns: ["850-watt", "safety", "switch", "cutting discs", "grinder", "850", "5"]
+},
+{
+id: 760,
+subTopic: "Điện cơ 5: Mua mô-tơ điện & dây curoa thay thế",
+qEn: "Do you have replacement V-belts and ball bearings for a single-phase electric motor?",
+qVi: "Tiệm mình có bán dây curoa và vòng bi bạc đạn thay thế cho động cơ điện một pha không?",
+aEn: "Yes, just tell me the belt code number or bring the old bearing so we can match the exact size.",
+aVi: "Có ạ, anh chỉ cần đọc mã số dây hoặc mang vòng bi cũ ra để bên em đo khớp đúng kích cỡ.",
+keywordsAsk: ["v-belts", "ball bearings", "electric motor", "replacement"],
+keywordsAns: ["belt code", "old bearing", "exact size", "match", "yes", "bearing"]
+},
+{
+id: 761,
+subTopic: "Điện cơ 6: Hỏi mua máy phát điện gia đình dự phòng mất điện",
+qEn: "What size portable generator do I need to run lights, fans, and a refrigerator during a power outage?",
+qVi: "Tôi cần máy phát điện di động công suất bao nhiêu để chạy đèn, quạt và tủ lạnh khi mất điện?",
+aEn: "A 3-kilowatt inverter generator is fuel-efficient and plenty strong for essential home appliances.",
+aVi: "Một chiếc máy phát điện biến tần 3kW vừa tiết kiệm nhiên liệu vừa đủ khỏe cho các thiết bị thiết yếu trong nhà.",
+keywordsAsk: ["generator", "power outage", "refrigerator", "lights"],
+keywordsAns: ["3-kilowatt", "inverter", "fuel-efficient", "appliances", "generator", "3"]
+}
+]
+},
+
+             // =========================================================================
+            // CHỦ ĐỀ zz: TIỆM BÁN ĐIỆN THOẠI (8 Tình huống)
+            // =========================================================================
+            q_hh: {
+                id: "q_hh",
+                title: "hh. TIỆM BÁN ĐIỆN THOẠI (Mobile Phone Store)",
+                items: [
+                    // 1. Hỏi mua điện thoại mới & tư vấn cấu hình
+                    {
+                        id: 762,
+                        subTopic: "Tiệm điện thoại 1: Tư vấn mua máy mới (Buying a Smartphone)",
+                        qEn: "Hi! I'm looking for a smartphone with a great camera and long battery life under five hundred dollars.",
+                        qVi: "Chào bạn! Tôi đang tìm một chiếc điện thoại chụp ảnh đẹp và pin trâu với giá dưới 500 đô la.",
+                        aEn: "This latest flagship model has a 50-megapixel camera and a 5,000mAh battery that lasts all day.",
+                        aVi: "Mẫu máy đời mới nhất này có camera 50 megapixel và viên pin 5.000mAh dùng thoải mái cả ngày ạ.",
+                        keywordsAsk: ["smartphone", "great camera", "battery life", "five hundred"],
+                        keywordsAns: ["megapixel", "battery", "all day", "flagship", "camera", "50", "5000"]
+                    },
+                    // 2. Chọn dung lượng bộ nhớ & màu sắc
+                    {
+                        id: 763,
+                        subTopic: "Tiệm điện thoại 2: Chọn dung lượng & màu sắc (Storage & Color)",
+                        qEn: "Do you have the 256GB version in titanium gray in stock?",
+                        qVi: "Cửa hàng có sẵn phiên bản bộ nhớ 256GB màu xám titan không ạ?",
+                        aEn: "Yes, we have brand-new sealed boxes in both titanium gray and midnight black.",
+                        aVi: "Có ạ, bên em có sẵn máy mới nguyên seal cả màu xám titan và đen huyền bí ạ.",
+                        keywordsAsk: ["256gb", "titanium gray", "in stock", "storage"],
+                        keywordsAns: ["sealed", "titanium gray", "midnight black", "brand-new", "yes", "stock"]
+                    },
+                    // 3. Hỏi máy bản quốc tế (Unlocked) & hỗ trợ eSIM
+                    {
+                        id: 764,
+                        subTopic: "Tiệm điện thoại 3: Bản quốc tế & eSIM (Unlocked & eSIM)",
+                        qEn: "Is this phone factory unlocked so I can use international SIM cards and eSIMs?",
+                        qVi: "Chiếc điện thoại này có phải bản quốc tế để tôi dùng được SIM nước ngoài và eSIM không?",
+                        aEn: "Yes, it is completely unlocked worldwide and supports dual eSIM activation.",
+                        aVi: "Vâng, máy là bản quốc tế mở khóa toàn cầu và hỗ trợ kích hoạt hai eSIM cùng lúc ạ.",
+                        keywordsAsk: ["unlocked", "sim cards", "esim", "international"],
+                        keywordsAns: ["unlocked", "worldwide", "dual esim", "esim", "supports", "yes"]
+                    },
+                    // 4. Dán kính cường lực & mua ốp lưng bảo vệ
+                    {
+                        id: 765,
+                        subTopic: "Tiệm điện thoại 4: Dán cường lực & Ốp lưng (Screen Protector & Case)",
+                        qEn: "Could you put a tempered glass screen protector on it and show me some shockproof cases?",
+                        qVi: "Bạn dán giúp tôi miếng kính cường lực và cho tôi xem vài mẫu ốp lưng chống sốc nhé?",
+                        aEn: "Sure! Our technician will apply the screen protector dust-free right away.",
+                        aVi: "Được ạ! Kỹ thuật viên bên em sẽ dán kính cường lực không bám bụi ngay cho anh/chị.",
+                        keywordsAsk: ["screen protector", "tempered glass", "shockproof cases", "case"],
+                        keywordsAns: ["technician", "dust-free", "right away", "screen protector", "sure", "cases"]
+                    },
+                    // 5. Hỏi mua củ sạc nhanh chính hãng
+                    {
+                        id: 766,
+                        subTopic: "Tiệm điện thoại 5: Mua củ sạc nhanh (Fast Charger)",
+                        qEn: "Does the phone box include a charging brick, or do I need to buy one separately?",
+                        qVi: "Trong hộp điện thoại có kèm sẵn củ sạc không, hay tôi phải mua rời bên ngoài ạ?",
+                        aEn: "It only includes a USB-C cable, so I recommend this 35-watt fast charger adapter.",
+                        aVi: "Trong hộp chỉ có cáp sạc USB-C thôi ạ, nên em khuyên anh/chị lấy thêm củ sạc nhanh 35W này.",
+                        keywordsAsk: ["charging brick", "include", "separately", "charger"],
+                        keywordsAns: ["cable", "35-watt", "fast charger", "adapter", "recommend", "35"]
+                    },
+                    // 6. Nhờ chuyển dữ liệu từ điện thoại cũ sang máy mới
+                    {
+                        id: 767,
+                        subTopic: "Tiệm điện thoại 6: Chuyển dữ liệu máy cũ (Data Transfer)",
+                        qEn: "Can your staff help transfer all my photos and contacts from my old phone to the new one?",
+                        qVi: "Nhân viên cửa hàng có thể hỗ trợ chuyển toàn bộ ảnh và danh bạ từ máy cũ sang máy mới giúp tôi không?",
+                        aEn: "Of course! We offer free data transfer and setup; it will take about twenty minutes.",
+                        aVi: "Tất nhiên rồi ạ! Bên em hỗ trợ chuyển dữ liệu và cài đặt miễn phí, mất khoảng 20 phút ạ.",
+                        keywordsAsk: ["transfer", "photos", "contacts", "old phone"],
+                        keywordsAns: ["free", "data transfer", "setup", "twenty minutes", "of course", "20"]
+                    },
+                    // 7. Sửa chữa / Thay pin / Thay màn hình bị vỡ
+                    {
+                        id: 768,
+                        subTopic: "Tiệm điện thoại 7: Thay pin & Sửa màn hình (Battery & Screen Repair)",
+                        qEn: "My phone battery drains very fast and the screen is cracked. How much does it cost to fix both?",
+                        qVi: "Pin điện thoại tôi tụt rất nhanh và màn hình bị nứt. Sửa cả hai hết bao nhiêu tiền ạ?",
+                        aEn: "Replacing the battery and screen with genuine parts costs one hundred and twenty dollars and takes one hour.",
+                        aVi: "Thay pin và màn hình linh kiện chính hãng hết 120 đô la và mất khoảng 1 tiếng ạ.",
+                        keywordsAsk: ["battery drains", "cracked", "fix", "how much"],
+                        keywordsAns: ["genuine parts", "one hundred", "twenty", "dollars", "one hour", "120", "1"]
+                    },
+                    // 8. Hỏi chương trình thu cũ đổi mới (Trade-in) & Bảo hành rơi vỡ
+                    {
+                        id: 769,
+                        subTopic: "Tiệm điện thoại 8: Thu cũ đổi mới & Bảo hành (Trade-in & Warranty)",
+                        qEn: "Do you have a trade-in program for my old phone, and what does the warranty cover?",
+                        qVi: "Cửa hàng có chương trình thu cũ đổi mới cho máy cũ của tôi không, và gói bảo hành bao gồm những gì?",
+                        aEn: "Yes, we can deduct your old phone's value from the price, and you get a one-year hardware warranty.",
+                        aVi: "Có ạ, bên em sẽ trừ thẳng giá trị máy cũ vào giá bán, và máy mới được bảo hành phần cứng 1 năm ạ.",
+                        keywordsAsk: ["trade-in", "old phone", "warranty", "cover"],
+                        keywordsAns: ["deduct", "value", "one-year", "hardware warranty", "yes", "1"]
+                    }
+                ]
+            }
+      
 
 
 
