@@ -204,6 +204,11 @@
     <option value="q_ae">ae. ĐI SIÊU THỊ & CỬA HÀNG TIỆN LỢI </option>
     <option value="q_af">af. CÔNG NGHỆ, MẠNG XÃ HỘI & AI </option>
     <option value="q_ag">ag. BẢO DƯỠNG XE & ĐỔ XĂNG</option>
+    <option value="q_ah">ah. TẠI PHÒNG TẬP GYM </option>
+    <option value="q_ai">ai. Ở CÔNG VIÊN </option>
+    <option value="q_ak">ak. Ở CHỢ HOA NHỮNG NGÀY GIÁP TẾT </option>
+    <option value="q_al">al. THĂM CHÙA & LỄ HỘI TRUYỀN THỐNG </option>
+    <option value="q_am">am. ĐI TIỆC CƯỚI & SINH NHẬT </option>
 
 
 
@@ -9508,8 +9513,501 @@ aEn: "Certainly! We include a complimentary foam wash and dry with every full se
 aVi: "Chắc chắn rồi ạ! Bên em tặng kèm dịch vụ rửa bọt tuyết và lau khô miễn phí cho mọi gói bảo dưỡng toàn diện ạ.",
 keywordsAsk: ["finishing", "maintenance", "foam wash", "wash"],
 keywordsAns: ["complimentary", "free", "foam wash", "dry", "full service", "certainly"]
+}
+]
+},
+             // =========================================================================
+            // 1. CHỦ ĐỀ ggg: TẠI PHÒNG TẬP GYM (8 Tình huống)
+            // =========================================================================
+            q_ah: {
+                id: "q_ah",
+                title: "ah. TẠI PHÒNG TẬP GYM (At the Fitness Gym)",
+                items: [
+                    // 1. Hỏi đăng ký gói hội viên phòng gym
+                    {
+                        id: 818,
+                        subTopic: "Phòng Gym 1: Đăng ký thẻ tập (Gym Membership)",
+                        qEn: "Hi! How much is a monthly gym membership, and does it include group yoga classes?",
+                        qVi: "Chào bạn! Thẻ tập gym theo tháng giá bao nhiêu, và có bao gồm các lớp tập yoga nhóm không ạ?",
+                        aEn: "It is twenty-five dollars per month, and you get unlimited access to all gym equipment and yoga classes.",
+                        aVi: "Giá là 25 đô la mỗi tháng ạ, và bạn được sử dụng không giới hạn toàn bộ máy tập cũng như các lớp yoga.",
+                        keywordsAsk: ["monthly", "gym membership", "yoga classes", "how much"],
+                        keywordsAns: ["twenty-five", "per month", "unlimited", "equipment", "yoga", "25"]
+                    },
+                    // 2. Hỏi thuê huấn luyện viên cá nhân (PT)
+                    {
+                        id: 819,
+                        subTopic: "Phòng Gym 2: Thuê huấn luyện viên cá nhân (Personal Trainer)",
+                        qEn: "I'm a beginner and want to lose weight safely. Can I book a personal trainer?",
+                        qVi: "Tôi là người mới bắt đầu và muốn giảm cân an toàn. Tôi có thể đặt lịch với huấn luyện viên cá nhân không?",
+                        aEn: "Certainly! Our certified trainer will design a custom workout plan and diet guide for you.",
+                        aVi: "Chắc chắn rồi ạ! Huấn luyện viên có chứng chỉ bên em sẽ thiết kế lịch tập và thực đơn riêng cho bạn.",
+                        keywordsAsk: ["beginner", "lose weight", "personal trainer", "book"],
+                        keywordsAns: ["certified", "trainer", "custom", "workout plan", "diet", "certainly"]
+                    },
+                    // 3. Hỏi cách sử dụng máy chạy bộ (Treadmill)
+                    {
+                        id: 820,
+                        subTopic: "Phòng Gym 3: Hướng dẫn máy chạy bộ (Treadmill Setup)",
+                        qEn: "Excuse me, how do I adjust the speed and incline on this treadmill?",
+                        qVi: "Xin lỗi, làm thế nào để điều chỉnh tốc độ và độ dốc trên chiếc máy chạy bộ này ạ?",
+                        aEn: "Press the green Start button first, then use the plus and minus arrows on the right handle.",
+                        aVi: "Bạn bấm nút Start màu xanh trước, sau đó dùng mũi tên cộng trừ trên tay cầm bên phải nhé.",
+                        keywordsAsk: ["adjust", "speed", "incline", "treadmill"],
+                        keywordsAns: ["green", "start button", "plus", "minus", "arrows", "handle"]
+                    },
+                    // 4. Hỏi dùng chung máy tập (Sharing Gym Equipment)
+                    {
+                        id: 821,
+                        subTopic: "Phòng Gym 4: Xin tập xen kẽ máy tập (Working In)",
+                        qEn: "Hi there! How many sets do you have left on the bench press? Mind if I work in?",
+                        qVi: "Chào bạn! Bạn còn mấy hiệp nữa trên ghế đẩy tạ này? Mình tập xen kẽ cùng được không?",
+                        aEn: "I only have two sets left! Feel free to jump in while I rest between sets.",
+                        aVi: "Mình chỉ còn hai hiệp nữa thôi! Bạn cứ vào tập thoải mái trong lúc mình nghỉ giữa hiệp nhé.",
+                        keywordsAsk: ["how many sets", "bench press", "work in", "left"],
+                        keywordsAns: ["two sets", "jump in", "rest", "feel free", "between sets", "2"]
+                    },
+                    // 5. Nhờ bạn tập đỡ tạ (Asking for a Spotter)
+                    {
+                        id: 822,
+                        subTopic: "Phòng Gym 5: Nhờ người đỡ tạ an toàn (Asking for a Spot)",
+                        qEn: "Excuse me, could you spot me for a minute while I lift this heavy barbell?",
+                        qVi: "Xin lỗi, bạn có thể đứng đỡ tạ giúp mình một phút khi mình nâng thanh tạ nặng này không?",
+                        aEn: "Sure thing! Just let me know when you're ready to unrack the bar.",
+                        aVi: "Sẵn sàng luôn! Cứ báo cho mình biết khi nào bạn sẵn sàng nhấc thanh tạ ra nhé.",
+                        keywordsAsk: ["spot me", "heavy barbell", "lift", "minute"],
+                        keywordsAns: ["sure thing", "ready", "unrack", "bar", "sure", "help"]
+                    },
+                    // 6. Hỏi khu vực tủ khóa & phòng xông hơi (Locker Room & Sauna)
+                    {
+                        id: 823,
+                        subTopic: "Phòng Gym 6: Tủ đồ & Phòng xông hơi (Lockers & Sauna)",
+                        qEn: "Where is the men's locker room, and is the steam sauna open right now?",
+                        qVi: "Phòng thay đồ tủ khóa nam ở đâu, và phòng xông hơi hiện có đang mở cửa không ạ?",
+                        aEn: "Go down the hallway on your left; the lockers are free and the sauna is heated until 9 PM.",
+                        aVi: "Bạn đi dọc hành lang bên tay trái; tủ khóa miễn phí và phòng xông hơi mở đến 9 giờ tối ạ.",
+                        keywordsAsk: ["locker room", "steam sauna", "sauna", "where"],
+                        keywordsAns: ["hallway", "left", "lockers", "free", "9 pm", "heated", "9"]
+                    },
+                    // 7. Mua nước tăng lực / sữa đạm sau buổi tập (Protein Shake)
+                    {
+                        id: 824,
+                        subTopic: "Phòng Gym 7: Quầy nước dinh dưỡng (Protein Bar)",
+                        qEn: "Can I get a cold chocolate whey protein shake after my workout?",
+                        qVi: "Cho tôi một ly sinh tố đạm whey vị sô-cô-la lạnh sau buổi tập nhé?",
+                        aEn: "Coming right up! Would you like it blended with banana or almond milk?",
+                        aVi: "Có ngay đây ạ! Bạn muốn xay cùng chuối hay sữa hạnh nhân ạ?",
+                        keywordsAsk: ["whey protein", "shake", "chocolate", "workout"],
+                        keywordsAns: ["banana", "almond milk", "blended", "coming right up", "sure", "milk"]
+                    },
+                    // 8. Nhắc nhở lau mồ hôi & cất tạ đúng chỗ (Gym Etiquette)
+                    {
+                        id: 825,
+                        subTopic: "Phòng Gym 8: Văn hóa phòng tập (Gym Etiquette)",
+                        qEn: "Please remember to wipe down the machine with a towel and re-rack your dumbbells when finished.",
+                        qVi: "Vui lòng nhớ lau sạch mồ hôi trên máy bằng khăn và xếp tạ đơn lại lên giá sau khi tập xong nhé.",
+                        aEn: "Of course! I always sanitize the bench and put all weights back in order.",
+                        aVi: "Tất nhiên rồi! Tôi luôn lau khử khuẩn ghế tập và cất tạ gọn gàng đúng vị trí ạ.",
+                        keywordsAsk: ["wipe down", "towel", "re-rack", "dumbbells"],
+                        keywordsAns: ["sanitize", "bench", "weights", "in order", "of course", "always"]
+                    }
+                ]
+            },
 
- }
+            // =========================================================================
+            // 2. CHỦ ĐỀ hhh: Ở CÔNG VIÊN (8 Tình huống)
+            // =========================================================================
+            q_ai: {
+                id: "q_ai",
+                title: "ai. Ở CÔNG VIÊN (At the Public Park)",
+                items: [
+                    // 1. Chào hỏi buổi sáng khi tập thể dục ở công viên
+                    {
+                        id: 826,
+                        subTopic: "Công viên 1: Chào buổi sáng tập thể dục (Morning Exercise)",
+                        qEn: "Good morning! The fresh air in the park today is wonderful for exercising, isn't it?",
+                        qVi: "Chào buổi sáng! Không khí trong lành ở công viên hôm nay thật tuyệt để tập thể dục phải không?",
+                        aEn: "Good morning! Yes, I come here every dawn to breathe the cool breeze and stretch.",
+                        aVi: "Chào buổi sáng! Đúng vậy, sáng sớm nào tôi cũng ra đây hít thở gió mát và vươn vai giãn cơ.",
+                        keywordsAsk: ["fresh air", "park", "exercising", "good morning"],
+                        keywordsAns: ["dawn", "cool breeze", "stretch", "every", "morning", "yes"]
+                    },
+                    // 2. Hỏi đường đến khu vui chơi trẻ em / hồ nước
+                    {
+                        id: 827,
+                        subTopic: "Công viên 2: Tìm khu vui chơi trẻ em (Finding Playground)",
+                        qEn: "Excuse me, could you tell me where the children's playground and swan lake are?",
+                        qVi: "Xin lỗi, bạn có thể chỉ giúp tôi khu vui chơi trẻ em và hồ thiên nga nằm ở phía nào không?",
+                        aEn: "Walk straight past the flower fountain, and you'll see the swings and slides on your right.",
+                        aVi: "Bạn đi thẳng qua đài phun nước hoa, sẽ thấy xích đu và cầu trượt ở ngay bên tay phải ạ.",
+                        keywordsAsk: ["playground", "swan lake", "where", "children"],
+                        keywordsAns: ["flower fountain", "swings", "slides", "right", "straight", "fountain"]
+                    },
+                    // 3. Tham gia nhóm nhảy dưỡng sinh / Aerobic buổi sáng
+                    {
+                        id: 828,
+subTopic: "Công viên 3: Tham gia nhóm thể dục nhịp điệu (Group Aerobics)",
+qEn: "Your morning dance group looks so energetic! Can beginners join in for free?",
+qVi: "Nhóm nhảy thể dục buổi sáng của các bạn trông tràn đầy năng lượng quá! Người mới có thể tham gia miễn phí không?",
+aEn: "Everyone is welcome! Just step into the back row and follow the music rhythm with us.",
+aVi: "Ai cũng được chào đón hết! Bạn cứ đứng vào hàng sau và nhún nhảy theo nhịp nhạc cùng tụi mình nhé.",
+keywordsAsk: ["dance group", "energetic", "beginners", "join"],
+keywordsAns: ["welcome", "back row", "music rhythm", "follow", "everyone", "free"]
+},
+// 4. Đọc sách thư giãn trên ghế đá công viên
+{
+id: 829,
+subTopic: "Công viên 4: Ngồi ghế đá đọc sách (Reading on a Park Bench)",
+qEn: "Mind if I share this shaded stone bench with you while I read my novel?",
+qVi: "Bạn có phiền không nếu tôi ngồi chung chiếc ghế đá râm mát này để đọc cuốn tiểu thuyết của mình?",
+aEn: "Not at all! Please have a seat; it's the quietest and coolest spot in the park.",
+aVi: "Không phiền chút nào! Mời bạn ngồi tự nhiên; đây là góc yên tĩnh và mát mẻ nhất công viên đấy.",
+keywordsAsk: ["stone bench", "share", "novel", "mind if"],
+keywordsAns: ["not at all", "have a seat", "quietest", "coolest", "spot", "seat"]
+},
+// 5. Dắt thú cưng đi dạo trong công viên
+{
+id: 830,
+subTopic: "Công viên 5: Dắt chó đi dạo (Walking the Dog)",
+qEn: "Your puppy is adorable! What breed is he, and can I pet him?",
+qVi: "Chú cún của bạn đáng yêu quá! Bé thuộc giống chó gì vậy, và tôi vuốt ve bé được không?",
+aEn: "Thank you! He's a six-month-old Corgi and he loves meeting friendly people.",
+aVi: "Cảm ơn bạn! Bé là giống Corgi 6 tháng tuổi và rất thích làm quen với mọi người thân thiện.",
+keywordsAsk: ["puppy", "adorable", "breed", "pet him"],
+keywordsAns: ["corgi", "six-month-old", "friendly", "loves", "thank", "6"]
+},
+// 6. Hỏi mượn máy tập thể dục công cộng ngoài trời
+{
+id: 831,
+subTopic: "Công viên 6: Khu máy tập thể dục ngoài trời (Outdoor Gym)",
+qEn: "Are you finished using the outdoor air-walker machine?",
+qVi: "Bạn đã tập xong máy đi bộ trên không ngoài trời này chưa ạ?",
+aEn: "Yes, I'm all done! It's all yours now.",
+aVi: "Rồi ạ, tôi tập xong rồi! Mời bạn vào tập nhé.",
+keywordsAsk: ["finished", "air-walker", "machine", "outdoor"],
+keywordsAns: ["all done", "all yours", "finished", "yes", "sure", "go ahead"]
+},
+// 7. Chơi thả diều vào buổi chiều gió mát
+{
+id: 832,
+subTopic: "Công viên 7: Thả diều buổi chiều (Flying Kites)",
+qEn: "Look how high that colorful dragon kite is flying! Is the afternoon wind strong enough?",
+qVi: "Nhìn con diều rồng sặc sỡ kia bay cao chưa kìa! Gió buổi chiều nay đủ mạnh để thả diều không?",
+aEn: "Yes, the steady sea breeze makes it super easy to launch kites on this open lawn.",
+aVi: "Có chứ, gió biển thổi đều khiến việc thả diều trên bãi cỏ rộng này cực kỳ dễ dàng.",
+keywordsAsk: ["dragon kite", "flying", "wind", "kite"],
+keywordsAns: ["sea breeze", "launch", "kites", "open lawn", "easy", "yes"]
+},
+// 8. Nhắc nhở giữ gìn cây xanh & không xả rác
+{
+id: 833,
+subTopic: "Công viên 8: Bảo vệ cảnh quan công viên (Keeping the Park Clean)",
+qEn: "Where is the nearest recycling bin so I can throw away my empty water bottle?",
+qVi: "Thùng rác tái chế gần nhất ở đâu để tôi vứt chai nước rỗng này ạ?",
+aEn: "There is a green recycling bin right next to the lamppost twenty meters ahead.",
+aVi: "Có một thùng rác tái chế màu xanh ngay cạnh cột đèn cách phía trước 20 mét ạ.",
+keywordsAsk: ["recycling bin", "throw away", "water bottle", "bin"],
+keywordsAns: ["green", "lamppost", "twenty meters", "ahead", "bin", "20"]
+}
+]
+},
+// =========================================================================
+// 3. CHỦ ĐỀ iii: Ở CHỢ HOA NHỮNG NGÀY GIÁP TẾT (8 Tình huống)
+// =========================================================================
+q_ak: {
+id: "q_ak",
+title: "ak. Ở CHỢ HOA NHỮNG NGÀY GIÁP TẾT (Tet Flower Market)",
+items: [
+// 1. Cảm nhận không khí nhộn nhịp của chợ hoa Tết
+{
+id: 834,
+subTopic: "Chợ hoa Tết 1: Không khí ngày giáp Tết (Tet Atmosphere)",
+qEn: "The Tet flower market is so vibrant and crowded today! What kind of flowers are you shopping for?",
+qVi: "Chợ hoa Tết hôm nay rực rỡ và nhộn nhịp quá! Bạn đang đi tìm mua loại hoa gì vậy?",
+aEn: "I'm looking for a blooming yellow apricot blossom tree and some bright red chrysanthemums.",
+aVi: "Tôi đang tìm một chậu hoa mai vàng nở rộ và vài chậu hoa cúc mâm xôi rực rỡ ạ.",
+keywordsAsk: ["tet flower market", "vibrant", "shopping for", "flowers"],
+keywordsAns: ["apricot blossom", "yellow", "chrysanthemums", "peach blossom", "kumquat", "tree"]
+},
+// 2. Hỏi giá chậu mai vàng / đào thắm
+{
+id: 835,
+subTopic: "Chợ hoa Tết 2: Hỏi giá cây mai / cây đào (Asking Tree Prices)",
+qEn: "How much is this potted yellow apricot tree with all these flower buds?",
+qVi: "Chậu mai vàng nhiều nụ hoa này giá bao nhiêu tiền vậy anh/chú?",
+aEn: "This five-year-old apricot tree is sixty dollars; its buds will bloom right on New Year's Eve.",
+aVi: "Cây mai năm năm tuổi này giá 60 đô la; nụ hoa sẽ nở bung đúng đêm Giao thừa luôn ạ.",
+keywordsAsk: ["apricot tree", "flower buds", "how much", "potted"],
+keywordsAns: ["sixty dollars", "buds", "bloom", "new year's eve", "years", "60"]
+},
+// 3. Chọn cây quất (tắc) cảnh trĩu quả
+{
+id: 836,
+subTopic: "Chợ hoa Tết 3: Chọn cây quất cảnh (Kumquat Trees)",
+qEn: "Why do Vietnamese families love displaying kumquat trees with ripe orange fruits during Tet?",
+qVi: "Tại sao các gia đình Việt Nam thích trưng cây quất sai trĩu quả chín vàng trong dịp Tết vậy?",
+aEn: "Because lush green leaves and golden fruits symbolize prosperity, good luck, and abundance for the new year.",
+aVi: "Vì lá xanh tươi tốt và quả vàng sum suê tượng trưng cho sự thịnh vượng, may mắn và sung túc cho năm mới.",
+keywordsAsk: ["kumquat trees", "orange fruits", "during tet", "why"],
+keywordsAns: ["prosperity", "good luck", "abundance", "new year", "symbolize", "golden"]
+},
+// 4. Trả giá nhẹ nhàng & xin lộc đầu năm
+{
+id: 837,
+subTopic: "Chợ hoa Tết 4: Mặc cả & Xin lộc lấy may (Friendly Bargaining)",
+qEn: "Can you give me a small New Year discount if I buy two pairs of marigold pots?",
+qVi: "Anh bớt cho tôi một chút lộc đầu năm nếu tôi mua hai cặp chậu hoa vạn thọ nhé?",
+aEn: "For New Year luck, I'll take five dollars off and throw in a small pot of lucky bamboo!",
+aVi: "Lấy lộc năm mới, em giảm cho anh/chị 5 đô la và tặng thêm một chậu trúc phát tài nhỏ nhé!",
+keywordsAsk: ["new year discount", "marigold", "two pairs", "discount"],
+keywordsAns: ["five dollars off", "lucky bamboo", "new year luck", "throw in", "sure", "5"]
+},
+// 5. Hỏi cách chăm sóc hoa nở đúng mùng 1 Tết
+{
+id: 838,
+subTopic: "Chợ hoa Tết 5: Bí quyết giữ hoa tươi lâu (Flower Care Tips)",
+qEn: "How should I water these orchids and lilies so they stay fresh throughout the Tet holiday?",
+qVi: "Tôi nên tưới nước cho mấy chậu lan và hoa ly này thế nào để hoa tươi suốt mấy ngày Tết?",
+aEn: "Mist the roots lightly every morning and keep the pots away from direct afternoon sunlight.",
+aVi: "Bạn phun sương nhẹ vào gốc mỗi sáng và đặt chậu tránh ánh nắng gắt buổi chiều nhé.",
+keywordsAsk: ["water", "orchids", "lilies", "stay fresh", "tet"],
+keywordsAns: ["mist", "roots", "every morning", "sunlight", "lightly", "pots"]
+},
+// 6. Thuê xe ba gác / xe tải nhỏ chở cây cảnh về nhà
+{
+id: 839,
+subTopic: "Chợ hoa Tết 6: Thuê xe chở chậu hoa về nhà (Delivering Pots Home)",
+qEn: "These ceramic flower pots are too heavy for my motorbike. Do you offer home delivery?",
+qVi: "Mấy chậu hoa bằng gốm này nặng quá không chở xe máy được. Ở đây có dịch vụ chở về tận nhà không ạ?",
+aEn: "Yes, our delivery tricycle can transport them safely right to your front porch for three dollars.",
+aVi: "Có ạ, xe ba gác giao hàng bên em sẽ chở an toàn tới tận hiên nhà bạn với phí 3 đô la ạ.",
+keywordsAsk: ["too heavy", "motorbike", "home delivery", "flower pots"],
+keywordsAns: ["tricycle", "transport", "front porch", "three dollars", "safely", "yes", "3"]
+},
+// 7. Chụp ảnh kỷ niệm áo dài tại đường hoa xuân
+{
+id: 840,
+subTopic: "Chợ hoa Tết 7: Chụp ảnh áo dài đón Xuân (Spring Flower Photos)",
+qEn: "Everyone is wearing colorful Ao Dai to take photos beside the giant mascot display!",
+qVi: "Mọi người ai cũng mặc Áo Dài rực rỡ để chụp ảnh bên cạnh tiểu cảnh linh vật khổng lồ!",
+aEn: "Let's take a group photo together in front of the cherry blossoms to capture this festive moment.",
+aVi: "Chúng ta hãy chụp chung một tấm ảnh trước rừng hoa anh đào để lưu giữ khoảnh khắc rộn ràng này nhé.",
+keywordsAsk: ["ao dai", "take photos", "mascot", "colorful"],
+keywordsAns: ["group photo", "cherry blossoms", "festive", "moment", "together", "photo"]
+},
+// 8. Chúc mừng năm mới An Khang Thịnh Vượng
+{
+id: 841,
+subTopic: "Chợ hoa Tết 8: Lời chúc Tết đầu xuân (New Year Greetings)",
+qEn: "Happy Lunar New Year! Wishing your family good health, happiness, and prosperity!",
+qVi: "Chúc mừng năm mới! Kính chúc gia đình bạn dồi dào sức khỏe, hạnh phúc và an khang thịnh vượng!",
+aEn: "Thank you! Wishing you a peaceful, successful, and joyful New Year as well!",
+aVi: "Cảm ơn bạn! Chúc bạn một năm mới bình an, thành công và tràn ngập niềm vui nhé!",
+keywordsAsk: ["lunar new year", "good health", "prosperity", "happy"],
+keywordsAns: ["peaceful", "successful", "joyful", "new year", "thank", "you too"]
+}
+]
+},
+            // =========================================================================
+            // 1. CHỦ ĐỀ jjj: THĂM CHÙA & LỄ HỘI TRUYỀN THỐNG (8 Tình huống)
+            // =========================================================================
+            q_al: {
+                id: "q_al",
+                title: "al. THĂM CHÙA & LỄ HỘI TRUYỀN THỐNG (Temples & Traditional Festivals)",
+                items: [
+                    // 1. Quy định trang phục khi vào chùa
+                    {
+                        id: 842,
+                        subTopic: "Thăm chùa 1: Trang phục lịch sự (Temple Dress Code)",
+                        qEn: "Excuse me, is there a dress code for entering the main hall of this ancient pagoda?",
+                        qVi: "Xin lỗi, có quy định trang phục nào khi bước vào chánh điện của ngôi chùa cổ này không ạ?",
+                        aEn: "Yes, please wear modest clothing covering your shoulders and knees, and take off your shoes before entering.",
+                        aVi: "Có ạ, vui lòng mặc trang phục kín đáo che vai và đầu gối, đồng thời cởi giày dép trước khi bước vào.",
+                        keywordsAsk: ["dress code", "main hall", "pagoda", "entering"],
+                        keywordsAns: ["modest", "shoulders", "knees", "take off", "shoes", "yes"]
+                    },
+                    // 2. Thắp hương cầu bình an đầu năm
+                    {
+                        id: 843,
+                        subTopic: "Thăm chùa 2: Thắp hương cầu bình an (Lighting Incense)",
+                        qEn: "Where can I get incense sticks to pray for my family's health and peace?",
+                        qVi: "Tôi có thể lấy nhang hương ở đâu để thắp cầu sức khỏe và bình an cho gia đình ạ?",
+                        aEn: "Incense sticks are available for free near the entrance courtyard; please light only one or three sticks.",
+                        aVi: "Nhang được đặt miễn phí gần sân cổng vào; bạn vui lòng chỉ thắp một hoặc ba nén thôi nhé.",
+                        keywordsAsk: ["incense sticks", "pray", "peace", "where"],
+                        keywordsAns: ["free", "courtyard", "one or three", "sticks", "entrance", "incense"]
+                    },
+                    // 3. Xin chữ thư pháp đầu xuân
+                    {
+                        id: 844,
+                        subTopic: "Lễ hội 3: Xin chữ thư pháp ông đồ (Traditional Calligraphy)",
+                        qEn: "What Vietnamese calligraphy character are you asking the master scholar to write for you?",
+                        qVi: "Bạn đang xin thầy đồ viết chữ thư pháp tiếng Việt nào cho năm mới vậy?",
+                        aEn: "I asked for the character 'Peace' (Binh An) on red paper to hang in my living room.",
+                        aVi: "Tôi xin chữ 'Bình An' trên giấy đỏ để treo trong phòng khách nhà mình.",
+                        keywordsAsk: ["calligraphy", "scholar", "write", "character"],
+                        keywordsAns: ["peace", "binh an", "red paper", "living room", "hang", "happiness"]
+                    },
+                    // 4. Xem múa lân sư rồng trong lễ hội
+                    {
+                        id: 845,
+                        subTopic: "Lễ hội 4: Xem múa Lân Sư Rồng (Lion & Dragon Dance)",
+                        qEn: "Listen to the loud drumbeats! Why do people perform the lion dance during traditional festivals?",
+                        qVi: "Nghe tiếng trống rộn ràng kìa! Tại sao mọi người lại biểu diễn múa lân trong các lễ hội truyền thống vậy?",
+                        aEn: "The lion dance is believed to bring good fortune, drive away bad luck, and create a joyful atmosphere.",
+                        aVi: "Người ta tin rằng múa lân sẽ mang lại vận may, xua đuổi điều xui xẻo và tạo bầu không khí vui tươi.",
+                        keywordsAsk: ["lion dance", "drumbeats", "traditional festivals", "why"],
+                        keywordsAns: ["good fortune", "bad luck", "joyful", "atmosphere", "luck", "bring"]
+                    },
+                    // 5. Thả đèn hoa đăng trên sông
+                    {
+                        id: 846,
+                        subTopic: "Lễ hội 5: Thả đèn hoa đăng (Floating Paper Lanterns)",
+                        qEn: "How beautiful are those glowing paper lanterns floating down the river tonight!",
+                        qVi: "Những chiếc đèn hoa đăng phát sáng trôi trên sông tối nay đẹp lung linh làm sao!",
+                        aEn: "Let's light a candle inside a lotus lantern, make a wish, and release it gently onto the water.",
+                        aVi: "Chúng ta hãy thắp nến trong một chiếc đèn hoa sen, ước một điều ước và thả nhẹ xuống mặt nước nhé.",
+                        keywordsAsk: ["paper lanterns", "floating", "river", "glowing"],
+                        keywordsAns: ["candle", "lotus lantern", "make a wish", "release", "water", "wish"]
+                    },
+                    // 6. Hỏi lịch sử & kiến trúc của ngôi chùa / đình làng
+                    {
+                        id: 847,
+                        subTopic: "Thăm chùa 6: Tìm hiểu lịch sử kiến trúc (Temple History)",
+                        qEn: "How old is this wooden pagoda, and what is it famous for?",
+                        qVi: "Ngôi chùa bằng gỗ này có tuổi đời bao lâu rồi, và chùa nổi tiếng về điều gì ạ?",
+                        aEn: "It was built over three hundred years ago and is famous for its intricate dragon carvings and peaceful lotus pond.",
+                        aVi: "Chùa được xây dựng cách đây hơn 300 năm và nổi tiếng với những chạm khắc rồng tinh xảo cùng hồ sen thanh tịnh.",
+                        keywordsAsk: ["how old", "wooden pagoda", "famous for", "history"],
+                        keywordsAns: ["three hundred", "years ago", "dragon carvings", "lotus pond", "built", "300"]
+                    },
+                    // 7. Thưởng thức cơm chay thanh tịnh tại chùa
+                    {
+                        id: 848,
+                        subTopic: "Thăm chùa 7: Dùng cơm chay tại chùa (Vegetarian Temple Meal)",
+                        qEn: "Does the temple serve free vegetarian meals to visitors on full moon days?",
+                        qVi: "Nhà chùa có phục vụ cơm chay miễn phí cho khách thập phương vào những ngày rằm không ạ?",
+                        aEn: "Yes, volunteers prepare delicious vegetarian noodles and tofu dishes for everyone at noon.",
+                        aVi: "Có ạ, các tình nguyện viên chuẩn bị bún chay và các món đậu hũ rất ngon cho mọi người vào buổi trưa.",
+                        keywordsAsk: ["vegetarian meals", "full moon", "serve", "temple"],
+                        keywordsAns: ["volunteers", "vegetarian", "noodles", "tofu", "noon", "yes"]
+                    },
+                    // 8. Tham gia trò chơi dân gian ngày hội (Kéo co, Đập niêu)
+                    {
+                        id: 849,
+                        subTopic: "Lễ hội 8: Trò chơi dân gian (Traditional Folk Games)",
+                        qEn: "What traditional folk games are taking place in the village square right now?",
+                        qVi: "Những trò chơi dân gian truyền thống nào đang diễn ra ở sân đình làng ngay lúc này vậy?",
+                        aEn: "People are cheering for the tug-of-war competition and blindfolded clay pot smashing!",
+                        aVi: "Mọi người đang cổ vũ nhiệt tình cho cuộc thi kéo co và trò bịt mắt đập niêu đất đấy!",
+                        keywordsAsk: ["folk games", "village square", "taking place", "games"],
+                        keywordsAns: ["tug-of-war", "blindfolded", "clay pot", "cheering", "competition", "games"]
+                    }
+                ]
+            },
+
+            // =========================================================================
+            // 2. CHỦ ĐỀ kkk: ĐI TIỆC CƯỚI & SINH NHẬT (8 Tình huống)
+            // =========================================================================
+            q_am: {
+                id: "q_am",
+                title: "am. ĐI TIỆC CƯỚI & SINH NHẬT (Weddings & Birthday Parties)",
+                items: [
+                    // 1. Chúc mừng cô dâu chú rể trong tiệc cưới
+                    {
+                        id: 850,
+                        subTopic: "Tiệc cưới 1: Chúc mừng cô dâu chú rể (Wedding Wishes)",
+                        qEn: "Congratulations to the bride and groom! You both look radiantly happy today!",
+                        qVi: "Xin chúc mừng cô dâu và chú rể! Hôm nay hai bạn trông thật rạng rỡ và hạnh phúc!",
+                        aEn: "Thank you so much for coming to celebrate our special day with us!",
+                        aVi: "Cảm ơn bạn rất nhiều vì đã đến chung vui trong ngày trọng đại của tụi mình!",
+                        keywordsAsk: ["bride and groom", "congratulations", "happy", "wedding"],
+                        keywordsAns: ["thank", "coming", "celebrate", "special day", "glad", "happy"]
+                    },
+                    // 2. Hỏi tìm bàn tiệc theo danh sách khách mời
+                    {
+                        id: 851,
+                        subTopic: "Tiệc cưới 2: Tìm bàn tiệc (Finding Reception Table)",
+                        qEn: "Excuse me, could you help me check which table number I am seated at?",
+                        qVi: "Xin lỗi, bạn có thể kiểm tra giúp tôi xem tôi được xếp ngồi ở bàn số mấy không ạ?",
+                        aEn: "You are at Table 8, right near the center stage. Let me escort you there.",
+                        aVi: "Anh/chị ngồi ở bàn số 8, ngay gần sân khấu chính ạ. Để em dẫn anh/chị tới bàn nhé.",
+                        keywordsAsk: ["table number", "seated", "check", "table"],
+                        keywordsAns: ["table 8", "center stage", "escort", "stage", "8"]
+                    },
+// 3. Gửi phong bì mừng cưới & Chụp ảnh cổng hoa
+{
+id: 852,
+subTopic: "Tiệc cưới 3: Mừng cưới & Chụp ảnh kỷ niệm (Wedding Gift & Photos)",
+qEn: "Where should I drop my wedding congratulation envelope before we take a photo together?",
+qVi: "Tôi bỏ phong bì mừng cưới vào hộp nào trước khi chúng ta chụp ảnh kỷ niệm chung nhỉ?",
+aEn: "You can place it inside the heart-shaped gift box right on the reception desk.",
+aVi: "Bạn có thể bỏ vào hộp quà hình trái tim ngay trên bàn lễ tân đón khách nhé.",
+keywordsAsk: ["envelope", "wedding", "gift box", "photo"],
+keywordsAns: ["heart-shaped", "gift box", "reception desk", "desk", "place", "box"]
+},
+// 4. Hỏi bạn thuộc phía nhà trai hay nhà gái
+{
+id: 853,
+subTopic: "Tiệc cưới 4: Trò chuyện làm quen cùng bàn tiệc (Table Small Talk)",
+qEn: "How do you know the newlyweds? Are you on the bride's side or the groom's side?",
+qVi: "Bạn quen cô dâu chú rể thế nào vậy? Bạn là khách phía nhà gái hay nhà trai?",
+aEn: "I'm on the groom's side—we went to the same university and have been best friends for ten years.",
+aVi: "Tôi ở phía nhà trai — tụi tôi học cùng trường đại học và chơi thân với nhau được 10 năm rồi.",
+keywordsAsk: ["newlyweds", "bride's side", "groom's side", "know"],
+keywordsAns: ["groom's side", "bride's side", "university", "best friends", "ten years", "10"]
+},
+// 5. Chúc mừng sinh nhật & Tặng quà
+{
+id: 854,
+subTopic: "Sinh nhật 5: Chúc mừng sinh nhật & Tặng quà (Birthday Wishes & Gift)",
+qEn: "Happy Birthday! I brought a small wrapped gift for you—hope you love it!",
+qVi: "Chúc mừng sinh nhật bạn! Mình có mang theo một món quà nhỏ gói sẵn tặng bạn — hy vọng bạn thích!",
+aEn: "Aww, thank you so much! You shouldn't have, I'm just happy you could make it!",
+aVi: "Ôi, cảm ơn bạn nhiều lắm! Bạn khách sáo quá, chỉ cần bạn đến dự là mình vui rồi!",
+keywordsAsk: ["happy birthday", "wrapped gift", "brought", "gift"],
+keywordsAns: ["thank", "shouldn't have", "happy", "make it", "sweet", "kind"]
+},
+// 6. Hát mừng sinh nhật & Thổi nến ước nguyện
+{
+id: 855,
+subTopic: "Sinh nhật 6: Thổi nến & Ước nguyện (Blowing Out Candles)",
+qEn: "Everyone sing Happy Birthday! Now close your eyes, make a wish, and blow out the candles!",
+qVi: "Mọi người cùng hát Chúc mừng sinh nhật nào! Bây giờ nhắm mắt lại, ước một điều ước và thổi nến đi nào!",
+aEn: "Thank you everyone! Now let's cut this delicious strawberry birthday cake together!",
+aVi: "Cảm ơn tất cả mọi người! Bây giờ chúng ta hãy cùng cắt chiếc bánh sinh nhật dâu tây ngon tuyệt này nhé!",
+keywordsAsk: ["make a wish", "blow out", "candles", "sing"],
+keywordsAns: ["cut", "strawberry", "birthday cake", "together", "thank", "cake"]
+},
+// 7. Mời nhau nâng ly chúc mừng trong bữa tiệc
+{
+id: 856,
+subTopic: "Tiệc tùng 7: Nâng ly chúc mừng (Party Toast)",
+qEn: "Let's raise our glasses to celebrate this wonderful occasion! Cheers!",
+qVi: "Chúng ta hãy cùng nâng ly chúc mừng dịp tuyệt vời này nào! Cạn ly!",
+aEn: "Cheers! Wishing everyone good health, success, and endless laughter!",
+aVi: "Cạn ly! Chúc tất cả mọi người sức khỏe dồi dào, thành công và luôn tràn ngập tiếng cười!",
+keywordsAsk: ["raise our glasses", "wonderful occasion", "cheers"],
+keywordsAns: ["cheers", "good health", "success", "laughter", "everyone", "toast"]
+},
+// 8. Cảm ơn chủ tiệc trước khi ra về
+{
+id: 857,
+subTopic: "Tiệc tùng 8: Chào tạm biệt chủ tiệc (Thanking the Host)",
+qEn: "Thank you for hosting such a wonderful party! The food and music were amazing.",
+qVi: "Cảm ơn bạn đã tổ chức một bữa tiệc thật tuyệt vời! Đồ ăn và âm nhạc đều xuất sắc.",
+aEn: "I'm so glad you had a great time! Get home safely and text me when you arrive.",
+aVi: "Mình rất vui vì bạn đã có khoảng thời gian vui vẻ! Về nhà cẩn thận và nhắn tin cho mình khi tới nơi nhé.",
+keywordsAsk: ["hosting", "wonderful party", "music", "amazing"],
+keywordsAns: ["great time", "get home safely", "text me", "arrive", "glad", "thank"]
+}
+
+
+
+
+
+
+
  ]
  }
  };
