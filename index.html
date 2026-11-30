@@ -478,8 +478,9 @@
                         </div>
                         <ul class="text-xs sm:text-sm text-slate-600 space-y-1.5 pl-2 list-disc list-inside">
                             <li>Chọn <b>Giọng Máy (Anh - Mỹ / Anh - Anh)</b> và kéo thanh <b>Tốc độ</b> (khuyên dùng 0.85x – 1.0x).</li>
-                            <li>Vào tab <b>Kho Câu Các Chủ Đề</b> (26 chủ đề thực tế) để đọc trước nội dung, xem nghĩa tiếng Việt và bấm <b>Nghe Hỏi / Nghe Đáp</b> cho quen tai.</li>
-                        </ul>
+                            <li>Vào tab <b>Kho Câu Các Chủ Đề</b> (các chủ đề thực tế) để đọc trước nội dung, xem nghĩa tiếng Việt và bấm <b>Nghe Hỏi / Nghe Đáp</b> cho quen tai.</li>
+                       <li>Để quay lại <b>Bắt Đầu Phản Xạ</b>,hãy nhấn vào <b> 2. Máy Hỏi - Phản Xạ .</b></li> 
+</ul>
                     </div>
 
                     <div class="bg-purple-50/60 border border-purple-200 rounded-2xl p-5 space-y-2">
@@ -552,7 +553,7 @@
                 id: "personal_life",
                 title: "Đời tư (Personal Life)",
                 items: [
-                    // 1. Tên (Name)
+                    // 1A. Tên (Name)
                     {
                         id: 1,
                         subTopic: "Tên (Name)",
@@ -563,9 +564,21 @@
                         keywordsAsk: ["name", "who are you", "call you"],
                         keywordsAns: ["my name", "i am", "i'm", "call me"]
                     },
-                    // 2. Tuổi (Age)
+                   // 1B. Tên (Name)
                     {
                         id: 2,
+                        subTopic: "Tên (Name)",
+                        qEn: "What's your name?",
+                        qVi: "Têncủa bạn là gì?",
+                        aEn: "My name's Quang.",
+                        aVi: "Tên của tôi là Quảng.",
+                        keywordsAsk: ["name", "who are you", "call you"],
+                        keywordsAns: ["my name", "i am", "i'm", "call me"]
+                    },
+
+                    // 2. Tuổi (Age)
+                    {
+                        id: 3,
                         subTopic: "Tuổi tác (Age)",
                         qEn: "How old are you?",
                         qVi: "Bạn bao nhiêu tuổi rồi?",
@@ -574,9 +587,9 @@
                         keywordsAsk: ["old", "age"],
                         keywordsAns: ["years old", "i am", "i'm", "twenty", "thirty", "forty", "fifty", "sixty", "teen", "1", "2", "3", "4", "5", "6", "7", "8", "9"]
                     },
-                    // 3. Nghề nghiệp (Occupation)
+                    // 3A. Nghề nghiệp (Occupation)
                     {
-                        id: 3,
+                        id: 4,
                         subTopic: "Nghề nghiệp (Job)",
                         qEn: "What do you do for a living?",
                         qVi: "Bạn làm nghề gì để kiếm sống?",
@@ -585,8 +598,20 @@
                         keywordsAsk: ["do you do", "job", "occupation", "work", "living"],
                         keywordsAns: ["i am a", "i am an", "i'm a", "i'm an", "work as", "work in", "work for", "teacher", "engineer", "doctor", "student", "nurse", "worker", "business", "farmer", "driver", "retired", "manager", "staff"]
                     },
+                    // 3B. Nghề nghiệp (Occupation)
                     {
-                        id: 4,
+                        id: 5,
+                        subTopic: "Nghề nghiệp (Job)",
+                        qEn: "What is your occupation?",
+                        qVi: "Bạn làm nghề gì?",
+                        aEn: "I am a worker.",
+                        aVi: "Tôi là công nhân",
+                        keywordsAsk: ["do you do", "job", "occupation", "work", "living"],
+                        keywordsAns: ["i am a", "i am an", "i'm a", "i'm an", "work as", "work in", "work for", "teacher", "engineer", "doctor", "student", "nurse", "worker", "business", "farmer", "driver", "retired", "manager", "staff"]
+                    },
+                    // 4A. Nơi làm việc(Workplace)
+                    {
+                        id: 6,
                         subTopic: "Nơi làm việc (Workplace)",
                         qEn: "Where do you work and do you enjoy your job?",
                         qVi: "Bạn làm việc ở đâu và bạn có thích công việc của mình không?",
@@ -595,9 +620,21 @@
                         keywordsAsk: ["where do you work", "enjoy your job", "like your job"],
                         keywordsAns: ["i work", "company", "school", "hospital", "office", "home", "yes", "love", "enjoy", "like"]
                     },
-                    // 4. Từ đâu đến / Quê quán (Origin / Hometown)
+                    // 4B. Nơi làm việc(Workplace)
                     {
-                        id: 5,
+                        id: 7,
+                        subTopic: "Nơi làm việc (Workplace)",
+                        qEn: "Where do you work?",
+                        qVi: "Bạn làm việc ở đâu?",
+                        aEn: "I work in a factory.",
+                        aVi: "Tôi làm việc tại một nhà máy.",
+                        keywordsAsk: ["where do you work", "enjoy your job", "like your job"],
+                        keywordsAns: ["i work", "company", "school", "hospital", "office", "home", "yes", "love", "enjoy", "like"]
+                    },
+
+                    // 4A. Từ đâu đến / Quê quán (Origin / Hometown)
+                    {
+                        id: 8,
                         subTopic: "Quê quán (Origin)",
                         qEn: "Where are you originally from?",
                         qVi: "Quê gốc của bạn ở đâu / Bạn từ đâu đến?",
@@ -606,9 +643,21 @@
                         keywordsAsk: ["from", "hometown", "born", "come from"],
                         keywordsAns: ["i am from", "i'm from", "from", "hometown", "vietnam", "province", "city"]
                     },
-                    // 5. Nơi sống hiện tại (Current Residence)
+                    // 4B. Từ đâu đến / Quê quán (Origin / Hometown)
                     {
-                        id: 6,
+                        id: 9,
+                        subTopic: "Quê quán (Origin)",
+                        qEn: "Where are you from?",
+                        qVi: "Bạn từ đâu đến?",
+                        aEn: "I'm from Phu Yen.",
+                        aVi: "Tôi đến từ Phú Yên.",
+                        keywordsAsk: ["from", "hometown", "born", "come from"],
+                        keywordsAns: ["i am from", "i'm from", "from", "hometown", "vietnam", "province", "city"]
+                    },
+
+                    // 5A. Nơi sống hiện tại (Current Residence)
+                    {
+                        id: 10,
                         subTopic: "Nơi sống hiện tại (Current Residence)",
                         qEn: "Where do you live now?",
                         qVi: "Hiện tại bạn đang sinh sống ở đâu?",
@@ -617,9 +666,21 @@
                         keywordsAsk: ["live now", "where do you live", "address", "staying"],
                         keywordsAns: ["i live", "living", "in", "city", "town", "village", "district", "street", "apartment", "house"]
                     },
-                    // 6. Lập gia đình hay chưa (Marital Status)
+                    // 5B. Nơi sống hiện tại (Current Residence)
                     {
-                        id: 7,
+                        id: 11,
+                        subTopic: "Nơi sống hiện tại (Current Residence)",
+                        qEn: "Where do you live now?",
+                        qVi: "Hiện tại bạn đang sinh sống ở đâu?",
+                        aEn: "I live in Da Nang City.",
+                        aVi: "Tôi đang sống ở Thành phố Đà Nẵng.",
+                        keywordsAsk: ["live now", "where do you live", "address", "staying"],
+                        keywordsAns: ["i live", "living", "in", "city", "town", "village", "district", "street", "apartment", "house"]
+                    },
+
+                    // 6A. Lập gia đình hay chưa (Marital Status)
+                    {
+                        id: 12,
                         subTopic: "Tình trạng hôn nhân (Marital Status)",
                         qEn: "Are you married or still single?",
                         qVi: "Bạn đã lập gia đình hay vẫn còn độc thân?",
@@ -628,9 +689,21 @@
                         keywordsAsk: ["married", "single", "marital", "wife", "husband", "spouse"],
                         keywordsAns: ["married", "single", "have a wife", "have a husband", "not yet", "divorced", "yes", "no"]
                     },
-                    // 7. Có con chưa? Bao nhiêu tuổi? Làm nghề gì? (Children, Ages & Jobs)
+                    // 6B. Lập gia đình hay chưa (Marital Status)
                     {
-                        id: 8,
+                        id: 13,
+                        subTopic: "Tình trạng hôn nhân (Marital Status)",
+                        qEn: "Are you married?",
+                        qVi: "Bạn đã lập gia đình chưa?",
+                        aEn: "I am married. ",
+                        aVi: "Tôi đã lập gia đình.",
+                        keywordsAsk: ["married", "single", "marital", "wife", "husband", "spouse"],
+                        keywordsAns: ["married", "single", "have a wife", "have a husband", "not yet", "divorced", "yes", "no"]
+                    },
+
+                    // 7A. Có con chưa? (Children)
+                    {
+                        id: 14,
                         subTopic: "Con cái (Children)",
                         qEn: "Do you have any children?",
                         qVi: "Bạn đã có con chưa?",
@@ -639,8 +712,20 @@
                         keywordsAsk: ["have any children", "have kids", "any kids", "children"],
                         keywordsAns: ["yes", "no", "i have", "son", "daughter", "children", "kids", "don't have"]
                     },
+                   // 7B. Có con chưa?(Children)
                     {
-                        id: 9,
+                        id: 15,
+                        subTopic: "Con cái (Children)",
+                        qEn: "Do you have any children?",
+                        qVi: "Bạn đã có con chưa?",
+                        aEn: "Yes, I have two children, a son and a daughter.",
+                        aVi: "Vâng, tôi có hai người con tuyệt vời, một trai và một gái.",
+                        keywordsAsk: ["have any children", "have kids", "any kids", "children"],
+                        keywordsAns: ["yes", "no", "i have", "son", "daughter", "children", "kids", "don't have"]
+                    },
+                    // 8A. Tuổi & Nghề của con (Children's Ages & Jobs)
+                    {
+                        id: 16,
                         subTopic: "Tuổi & Nghề của con (Children's Ages & Jobs)",
                         qEn: "How old are your children and what do they do?",
                         qVi: "Các con của bạn bao nhiêu tuổi và chúng đang làm gì?",
@@ -649,9 +734,32 @@
                         keywordsAsk: ["old are your children", "children do", "kids do", "son", "daughter"],
                         keywordsAns: ["son", "daughter", "years old", "student", "school", "university", "works", "engineer", "doctor", "teacher", "child", "don't have"]
                     },
-                    // 8. Đang sống với ai (Who do you live with)
+                    // 8B. Tuổi & Nghề của con (Children's Ages & Jobs)
                     {
-                        id: 10,
+                        id: 17,
+                        subTopic: "Tuổi của con (Children's Ages )",
+                        qEn: "How old are your children?",
+                        qVi: "Các con của bạn bao nhiêu tuổi?",
+                        aEn: "My son is twenty-four, and my daughter is nineteen.",
+                        aVi: "Con trai tôi 24 tuổi , còn con gái tôi 19 tuổi.",
+                        keywordsAsk: ["old are your children", "children do", "kids do", "son", "daughter"],
+                        keywordsAns: ["son", "daughter", "years old", "student", "school", "university", "works", "engineer", "doctor", "teacher", "child", "don't have"]
+                    },
+                    // 8C. Nghề của con (Children's Jobs)
+                    {
+                        id: 18,
+                        subTopic: "Nghề của con (Children's Jobs)",
+                        qEn: "What do they do?",
+                        qVi: "Chúng đang làm gì?",
+                        aEn: "My son iworks as an IT engineer, and my daughter is a university student.",
+                        aVi: "Con trai tôi làm kỹ sư công nghệ thông tin, còn con gái tôi  đang là sinh viên đại học.",
+                        keywordsAsk: ["old are your children", "children do", "kids do", "son", "daughter"],
+                        keywordsAns: ["son", "daughter", "years old", "student", "school", "university", "works", "engineer", "doctor", "teacher", "child", "don't have"]
+                    },
+
+                    // 9A. Đang sống với ai (Who do you live with)
+                    {
+                        id: 19,
                         subTopic: "Đang sống cùng ai (Living Companions)",
                         qEn: "Who are you living with right now?",
                         qVi: "Hiện tại bạn đang sống chung với ai?",
@@ -660,9 +768,21 @@
                         keywordsAsk: ["who do you live", "living with", "live alone"],
                         keywordsAns: ["i live with", "live alone", "parents", "family", "wife", "husband", "children", "kids", "friends", "mother", "father"]
                     },
-                    // 9. Có anh chị em không? Số lượng? Làm nghề gì? (Siblings, Count & Jobs)
+                    // 9B. Đang sống với ai (Who do you live with)
                     {
-                        id: 11,
+                        id: 20,
+                        subTopic: "Đang sống cùng ai (Living Companions)",
+                        qEn: "Who do you live with?",
+                        qVi: "Bạn đang sống với ai?",
+                        aEn: "I live alone.",
+                        aVi: "Tôi sống một mình.",
+                        keywordsAsk: ["who do you live", "living with", "live alone"],
+                        keywordsAns: ["i live with", "live alone", "parents", "family", "wife", "husband", "children", "kids", "friends", "mother", "father"]
+                    },
+
+                    // 10A. Có anh chị em không? Số lượng? Làm nghề gì? (Siblings, Count & Jobs)
+                    {
+                        id: 21,
                         subTopic: "Anh chị em & Số lượng (Siblings)",
                         qEn: "Do you have any brothers or sisters? How many?",
                         qVi: "Bạn có anh chị em ruột không? Có bao nhiêu người?",
@@ -671,19 +791,31 @@
                         keywordsAsk: ["brothers or sisters", "siblings", "how many"],
                         keywordsAns: ["yes", "no", "brother", "sister", "only child", "one", "two", "three", "i have"]
                     },
+                    // 10B. Có anh chị em không? Số lượng? (Siblings, Count )
                     {
-                        id: 12,
+                        id: 22,
+                        subTopic: "Anh chị em (Siblings)",
+                        qEn: "Do you have any brothers or sisters?",
+                        qVi: "Bạn có anh chị em ruột không?",
+                        aEn: "Yes, I have one older brother and two younger sisters.",
+                        aVi: "Có, tôi có một anh trai và hai em gái.",
+                        keywordsAsk: ["brothers or sisters", "siblings", "how many"],
+                        keywordsAns: ["yes", "no", "brother", "sister", "only child", "one", "two", "three", "i have"]
+                    },
+                    // 10C. Nghề nghiệp của anh chị em (Siblings' Jobs)
+                    {
+                        id: 23,
                         subTopic: "Nghề nghiệp của anh chị em (Siblings' Jobs)",
-                        qEn: "What do your brothers and sisters do for a living?",
+                        qEn: "What do your brothers do?",
                         qVi: "Anh chị em của bạn đang làm nghề gì?",
-                        aEn: "My older brother is a doctor at a city hospital, and my younger sister is an accountant.",
-                        aVi: "Anh trai tôi là bác sĩ tại một bệnh viện thành phố, còn em gái tôi là kế toán.",
+                        aEn: "My older brother is a farmer, and my younger sister is a nurse.",
+                        aVi: "Anh trai tôi là nông dân, còn em gái tôi là y tá.",
                         keywordsAsk: ["brothers and sisters do", "brother do", "sister do", "siblings do"],
                         keywordsAns: ["brother", "sister", "is a", "works as", "teacher", "doctor", "nurse", "engineer", "student", "business", "worker", "only child"]
                     },
-                    // 10. Sở thích (Hobbies)
+                    // 11. Sở thích (Hobbies)
                     {
-                        id: 13,
+                        id: 24,
                         subTopic: "Sở thích lúc rảnh (Hobbies)",
                         qEn: "What are your hobbies in your free time?",
                         qVi: "Sở thích của bạn vào thời gian rảnh rỗi là gì?",
